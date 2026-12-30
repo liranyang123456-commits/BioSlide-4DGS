@@ -1,0 +1,1641 @@
+{
+ "boundary": "lower third of the fixed-lung head-foot extent",
+ "per_case": {
+  "case01": {
+   "n_lower": 242,
+   "n_upper": 649,
+   "BioSlide": {
+    "diaphragm_mm": 0.3551977872848511,
+    "upper_mm": 0.18929722905158997
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.34718579053878784,
+    "upper_mm": 0.1862160712480545
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.38951534032821655,
+    "upper_mm": 0.22063666582107544
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 0.732711672782898,
+    "upper_mm": 0.494032084941864
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.3084675073623657,
+    "upper_mm": 0.1810539960861206
+   },
+   "Identity": {
+    "diaphragm_mm": 4.385809898376465,
+    "upper_mm": 5.922929286956787
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.387204647064209,
+    "upper_mm": 0.3117270767688751
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.4148421585559845,
+    "upper_mm": 0.3243386447429657
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.5242371559143066,
+    "upper_mm": 0.3174571096897125
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.7627221941947937,
+    "upper_mm": 0.43395695090293884
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.6116830110549927,
+    "upper_mm": 0.3201709985733032
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.0640894174575806,
+    "upper_mm": 0.4799790680408478
+   }
+  },
+  "case02": {
+   "n_lower": 259,
+   "n_upper": 625,
+   "BioSlide": {
+    "diaphragm_mm": 0.2826899588108063,
+    "upper_mm": 0.24483951926231384
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.2750038504600525,
+    "upper_mm": 0.24785974621772766
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.32924726605415344,
+    "upper_mm": 0.3079793155193329
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 1.6362639665603638,
+    "upper_mm": 1.5022892951965332
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.23602047562599182,
+    "upper_mm": 0.22579462826251984
+   },
+   "Identity": {
+    "diaphragm_mm": 9.833992958068848,
+    "upper_mm": 10.786881446838379
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.36012905836105347,
+    "upper_mm": 0.327117383480072
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.4196505844593048,
+    "upper_mm": 0.3492889702320099
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.4394240081310272,
+    "upper_mm": 0.3467414081096649
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.747947633266449,
+    "upper_mm": 0.6497094035148621
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.4012030065059662,
+    "upper_mm": 0.3295316994190216
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.6624048948287964,
+    "upper_mm": 0.4958387315273285
+   }
+  },
+  "case03": {
+   "n_lower": 327,
+   "n_upper": 957,
+   "BioSlide": {
+    "diaphragm_mm": 0.14651459455490112,
+    "upper_mm": 0.13405342400074005
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.155653715133667,
+    "upper_mm": 0.13694150745868683
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.07468368858098984,
+    "upper_mm": 0.08094333112239838
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 0.7248526811599731,
+    "upper_mm": 0.655448317527771
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.14241589605808258,
+    "upper_mm": 0.15549936890602112
+   },
+   "Identity": {
+    "diaphragm_mm": 11.671684265136719,
+    "upper_mm": 10.734444618225098
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.37412235140800476,
+    "upper_mm": 0.3498980700969696
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.43578654527664185,
+    "upper_mm": 0.35746467113494873
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.3336140215396881,
+    "upper_mm": 0.241391122341156
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.7170255184173584,
+    "upper_mm": 0.46807414293289185
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.3297809660434723,
+    "upper_mm": 0.23888371884822845
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.8677372932434082,
+    "upper_mm": 0.426125705242157
+   }
+  },
+  "case04": {
+   "n_lower": 289,
+   "n_upper": 1030,
+   "BioSlide": {
+    "diaphragm_mm": 0.2979566752910614,
+    "upper_mm": 0.24087953567504883
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.3096442222595215,
+    "upper_mm": 0.2468656301498413
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.5930099487304688,
+    "upper_mm": 0.542723536491394
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 1.7809733152389526,
+    "upper_mm": 2.866931915283203
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.32439759373664856,
+    "upper_mm": 0.27923938632011414
+   },
+   "Identity": {
+    "diaphragm_mm": 10.859427452087402,
+    "upper_mm": 15.222550392150879
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.3692684471607208,
+    "upper_mm": 0.3568915128707886
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.44827768206596375,
+    "upper_mm": 0.3806482255458832
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.39788591861724854,
+    "upper_mm": 0.3255422115325928
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.47880685329437256,
+    "upper_mm": 0.57574462890625
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.37441587448120117,
+    "upper_mm": 0.30947065353393555
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.5935770273208618,
+    "upper_mm": 0.5617401003837585
+   }
+  },
+  "case05": {
+   "n_lower": 292,
+   "n_upper": 1045,
+   "BioSlide": {
+    "diaphragm_mm": 0.7759105563163757,
+    "upper_mm": 0.42016059160232544
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.7657715082168579,
+    "upper_mm": 0.4227839410305023
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 5.034554958343506,
+    "upper_mm": 1.5770223140716553
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 6.4984025955200195,
+    "upper_mm": 4.083100318908691
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 2.0215108394622803,
+    "upper_mm": 0.6702320575714111
+   },
+   "Identity": {
+    "diaphragm_mm": 11.785056114196777,
+    "upper_mm": 11.896747589111328
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.8445818424224854,
+    "upper_mm": 0.44712212681770325
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 2.7205305099487305,
+    "upper_mm": 1.1482348442077637
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.2461103200912476,
+    "upper_mm": 0.6896985769271851
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.2016966342926025,
+    "upper_mm": 1.3956055641174316
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.1731330156326294,
+    "upper_mm": 0.6365370750427246
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.019325017929077,
+    "upper_mm": 0.9309760928153992
+   }
+  },
+  "case06": {
+   "n_lower": 453,
+   "n_upper": 1093,
+   "BioSlide": {
+    "diaphragm_mm": 0.16883806884288788,
+    "upper_mm": 0.151480570435524
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.1659303605556488,
+    "upper_mm": 0.15315859019756317
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.10478077083826065,
+    "upper_mm": 0.09696821868419647
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 0.4469670057296753,
+    "upper_mm": 0.3598693311214447
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.1442909836769104,
+    "upper_mm": 0.13545183837413788
+   },
+   "Identity": {
+    "diaphragm_mm": 13.355693817138672,
+    "upper_mm": 9.288636207580566
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.3324096202850342,
+    "upper_mm": 0.2989305257797241
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.39281806349754333,
+    "upper_mm": 0.31747373938560486
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.342204213142395,
+    "upper_mm": 0.30174484848976135
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.7021104097366333,
+    "upper_mm": 1.0508784055709839
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.362836629152298,
+    "upper_mm": 0.2768767476081848
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.0611106157302856,
+    "upper_mm": 0.8188850283622742
+   }
+  },
+  "case07": {
+   "n_lower": 392,
+   "n_upper": 1203,
+   "BioSlide": {
+    "diaphragm_mm": 1.1321524381637573,
+    "upper_mm": 0.9670684337615967
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.1050139665603638,
+    "upper_mm": 0.9579053521156311
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 7.140244483947754,
+    "upper_mm": 4.752974510192871
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 15.048185348510742,
+    "upper_mm": 11.136992454528809
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 3.1345202922821045,
+    "upper_mm": 1.6550877094268799
+   },
+   "Identity": {
+    "diaphragm_mm": 18.806495666503906,
+    "upper_mm": 21.038326263427734
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.2470706701278687,
+    "upper_mm": 1.1022686958312988
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 3.6271212100982666,
+    "upper_mm": 2.644266366958618
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.6584899425506592,
+    "upper_mm": 1.239795446395874
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 5.636651515960693,
+    "upper_mm": 4.621593475341797
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.5183945894241333,
+    "upper_mm": 1.0961863994598389
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 3.256725788116455,
+    "upper_mm": 1.7969131469726562
+   }
+  },
+  "case08": {
+   "n_lower": 242,
+   "n_upper": 654,
+   "BioSlide": {
+    "diaphragm_mm": 0.36965253949165344,
+    "upper_mm": 0.21210603415966034
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.36964675784111023,
+    "upper_mm": 0.2185789793729782
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.47529470920562744,
+    "upper_mm": 0.2960703372955322
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 2.5581271648406982,
+    "upper_mm": 1.6267224550247192
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.3224165737628937,
+    "upper_mm": 0.8248609304428101
+   },
+   "Identity": {
+    "diaphragm_mm": 10.87157154083252,
+    "upper_mm": 20.01311683654785
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.4761997163295746,
+    "upper_mm": 0.36088505387306213
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.5430642366409302,
+    "upper_mm": 0.38277268409729004
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.5031704306602478,
+    "upper_mm": 0.2967858612537384
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.8241193294525146,
+    "upper_mm": 0.5748966932296753
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.47844186425209045,
+    "upper_mm": 0.2818986177444458
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.8429975509643555,
+    "upper_mm": 0.4738290309906006
+   }
+  },
+  "case09": {
+   "n_lower": 265,
+   "n_upper": 833,
+   "BioSlide": {
+    "diaphragm_mm": 0.9158178567886353,
+    "upper_mm": 0.7193140983581543
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.8568757772445679,
+    "upper_mm": 0.7166777849197388
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 7.228790283203125,
+    "upper_mm": 2.7087597846984863
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 9.410423278808594,
+    "upper_mm": 7.317516326904297
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 4.028934001922607,
+    "upper_mm": 1.0638127326965332
+   },
+   "Identity": {
+    "diaphragm_mm": 21.057645797729492,
+    "upper_mm": 18.767822265625
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 2.140371561050415,
+    "upper_mm": 0.8781041502952576
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 5.374845027923584,
+    "upper_mm": 2.147200345993042
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.4626420736312866,
+    "upper_mm": 0.8770720958709717
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.809230327606201,
+    "upper_mm": 1.7890875339508057
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.2580760717391968,
+    "upper_mm": 0.7823601365089417
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.3333115577697754,
+    "upper_mm": 1.1788902282714844
+   }
+  },
+  "case10": {
+   "n_lower": 239,
+   "n_upper": 980,
+   "BioSlide": {
+    "diaphragm_mm": 0.2838638126850128,
+    "upper_mm": 0.24560609459877014
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.2820250689983368,
+    "upper_mm": 0.2497924119234085
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.246381938457489,
+    "upper_mm": 0.2228230983018875
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 1.9038913249969482,
+    "upper_mm": 0.8854459524154663
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.27612677216529846,
+    "upper_mm": 0.30291667580604553
+   },
+   "Identity": {
+    "diaphragm_mm": 13.342214584350586,
+    "upper_mm": 13.912467956542969
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.46750491857528687,
+    "upper_mm": 0.3966495394706726
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.5449710488319397,
+    "upper_mm": 0.3832816481590271
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.38581591844558716,
+    "upper_mm": 0.33304542303085327
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.072951316833496,
+    "upper_mm": 0.6988428831100464
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.3844836950302124,
+    "upper_mm": 0.3211670517921448
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.7082310318946838,
+    "upper_mm": 0.49844470620155334
+   }
+  },
+  "case11": {
+   "n_lower": 444,
+   "n_upper": 1056,
+   "BioSlide": {
+    "diaphragm_mm": 0.8170974254608154,
+    "upper_mm": 0.8081870079040527
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.7794681787490845,
+    "upper_mm": 0.7993143200874329
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 1.6700637340545654,
+    "upper_mm": 3.336156129837036
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 5.343108654022217,
+    "upper_mm": 11.854157447814941
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.8473214507102966,
+    "upper_mm": 0.9982580542564392
+   },
+   "Identity": {
+    "diaphragm_mm": 19.20322608947754,
+    "upper_mm": 15.132181167602539
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.8756393790245056,
+    "upper_mm": 1.1162306070327759
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 3.409968137741089,
+    "upper_mm": 5.415555000305176
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.104691743850708,
+    "upper_mm": 1.159036636352539
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 2.6272904872894287,
+    "upper_mm": 3.5371689796447754
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.9820930361747742,
+    "upper_mm": 1.0008540153503418
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.6584502458572388,
+    "upper_mm": 1.6444470882415771
+   }
+  },
+  "case12": {
+   "n_lower": 159,
+   "n_upper": 748,
+   "BioSlide": {
+    "diaphragm_mm": 2.7677767276763916,
+    "upper_mm": 2.0200061798095703
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 4.954128265380859,
+    "upper_mm": 1.9072283506393433
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 32.133323669433594,
+    "upper_mm": 7.713258266448975
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 10.414848327636719,
+    "upper_mm": 9.235725402832031
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 18.68855857849121,
+    "upper_mm": 11.85887622833252
+   },
+   "Identity": {
+    "diaphragm_mm": 33.434871673583984,
+    "upper_mm": 25.736915588378906
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 9.044694900512695,
+    "upper_mm": 2.9777493476867676
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 20.315073013305664,
+    "upper_mm": 7.7373528480529785
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 2.264894485473633,
+    "upper_mm": 1.9650484323501587
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 5.9943976402282715,
+    "upper_mm": 3.9639265537261963
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 2.018616199493408,
+    "upper_mm": 1.7529280185699463
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 4.297705173492432,
+    "upper_mm": 3.1403932571411133
+   }
+  },
+  "case13": {
+   "n_lower": 499,
+   "n_upper": 711,
+   "BioSlide": {
+    "diaphragm_mm": 0.4741840064525604,
+    "upper_mm": 0.39985933899879456
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.451093465089798,
+    "upper_mm": 0.3968951106071472
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.9809945821762085,
+    "upper_mm": 0.7807512283325195
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 3.5527520179748535,
+    "upper_mm": 2.5219743251800537
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.41933417320251465,
+    "upper_mm": 0.38797125220298767
+   },
+   "Identity": {
+    "diaphragm_mm": 10.65996265411377,
+    "upper_mm": 11.835556030273438
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.4186364412307739,
+    "upper_mm": 0.35009539127349854
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.5470152497291565,
+    "upper_mm": 0.41132450103759766
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.5864758491516113,
+    "upper_mm": 0.5016478896141052
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.7641069889068604,
+    "upper_mm": 1.0646400451660156
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.5269206166267395,
+    "upper_mm": 0.4695644974708557
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.0256882905960083,
+    "upper_mm": 0.7128860354423523
+   }
+  },
+  "case14": {
+   "n_lower": 436,
+   "n_upper": 1699,
+   "BioSlide": {
+    "diaphragm_mm": 0.2122814953327179,
+    "upper_mm": 0.22610647976398468
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.22464759647846222,
+    "upper_mm": 0.2263016551733017
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.18423469364643097,
+    "upper_mm": 0.20425739884376526
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 0.6920011043548584,
+    "upper_mm": 1.330015778541565
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.21764177083969116,
+    "upper_mm": 0.23263560235500336
+   },
+   "Identity": {
+    "diaphragm_mm": 12.235275268554688,
+    "upper_mm": 13.967307090759277
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.3985308110713959,
+    "upper_mm": 0.3850645422935486
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.4452391564846039,
+    "upper_mm": 0.3972071707248688
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.37005457282066345,
+    "upper_mm": 0.3307020664215088
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.6127431392669678,
+    "upper_mm": 0.6382237076759338
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.3342125713825226,
+    "upper_mm": 0.3319149911403656
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.5805261135101318,
+    "upper_mm": 0.5389766693115234
+   }
+  },
+  "case15": {
+   "n_lower": 476,
+   "n_upper": 1614,
+   "BioSlide": {
+    "diaphragm_mm": 0.45678043365478516,
+    "upper_mm": 0.36591097712516785
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.4616459310054779,
+    "upper_mm": 0.3710264265537262
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 1.5389525890350342,
+    "upper_mm": 1.00663161277771
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 3.957658529281616,
+    "upper_mm": 2.050748825073242
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.4909471571445465,
+    "upper_mm": 0.3594869375228882
+   },
+   "Identity": {
+    "diaphragm_mm": 10.870213508605957,
+    "upper_mm": 13.962503433227539
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.5095381736755371,
+    "upper_mm": 0.41101256012916565
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.7868705987930298,
+    "upper_mm": 0.4615783989429474
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.7051414847373962,
+    "upper_mm": 0.4610854983329773
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.9927324652671814,
+    "upper_mm": 0.7314953804016113
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.706427812576294,
+    "upper_mm": 0.4419527053833008
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.9204709529876709,
+    "upper_mm": 0.6106367111206055
+   }
+  },
+  "case16": {
+   "n_lower": 274,
+   "n_upper": 1018,
+   "BioSlide": {
+    "diaphragm_mm": 2.1015944480895996,
+    "upper_mm": 1.9121894836425781
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 2.0088212490081787,
+    "upper_mm": 1.87497079372406
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 2.583540678024292,
+    "upper_mm": 3.888324022293091
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 5.075366497039795,
+    "upper_mm": 7.984338283538818
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 3.2134270668029785,
+    "upper_mm": 1.9102814197540283
+   },
+   "Identity": {
+    "diaphragm_mm": 22.635986328125,
+    "upper_mm": 18.75017738342285
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 2.317678213119507,
+    "upper_mm": 2.092177629470825
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 5.88827657699585,
+    "upper_mm": 4.520744800567627
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 2.3654868602752686,
+    "upper_mm": 2.1047959327697754
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.574157238006592,
+    "upper_mm": 3.1552159786224365
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 2.2410507202148438,
+    "upper_mm": 1.9928638935089111
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 3.3692824840545654,
+    "upper_mm": 2.568176031112671
+   }
+  },
+  "case17": {
+   "n_lower": 389,
+   "n_upper": 1269,
+   "BioSlide": {
+    "diaphragm_mm": 1.5323349237442017,
+    "upper_mm": 1.1343435049057007
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.341688632965088,
+    "upper_mm": 1.0823707580566406
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 5.560898303985596,
+    "upper_mm": 3.195099353790283
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 4.819876194000244,
+    "upper_mm": 5.891183853149414
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 1.376630187034607,
+    "upper_mm": 1.2341150045394897
+   },
+   "Identity": {
+    "diaphragm_mm": 16.708629608154297,
+    "upper_mm": 13.703651428222656
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.249463677406311,
+    "upper_mm": 1.1694554090499878
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 2.2709109783172607,
+    "upper_mm": 2.2548933029174805
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.561833143234253,
+    "upper_mm": 1.2483699321746826
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.490952968597412,
+    "upper_mm": 2.489750623703003
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.3553634881973267,
+    "upper_mm": 1.1333096027374268
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.2982611656188965,
+    "upper_mm": 1.6801096200942993
+   }
+  },
+  "case18": {
+   "n_lower": 202,
+   "n_upper": 1001,
+   "BioSlide": {
+    "diaphragm_mm": 4.3749871253967285,
+    "upper_mm": 2.238778829574585
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 4.385344982147217,
+    "upper_mm": 2.223703622817993
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 14.544015884399414,
+    "upper_mm": 7.551109790802002
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 8.766241073608398,
+    "upper_mm": 7.091876983642578
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 7.988457202911377,
+    "upper_mm": 3.4184341430664062
+   },
+   "Identity": {
+    "diaphragm_mm": 24.7259464263916,
+    "upper_mm": 12.33629322052002
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 2.7424871921539307,
+    "upper_mm": 1.8333935737609863
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 8.641357421875,
+    "upper_mm": 3.920593500137329
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 2.5940372943878174,
+    "upper_mm": 1.3557848930358887
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 5.5426740646362305,
+    "upper_mm": 2.184910297393799
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 2.474912643432617,
+    "upper_mm": 1.2681275606155396
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 3.6356170177459717,
+    "upper_mm": 1.8101582527160645
+   }
+  },
+  "case19": {
+   "n_lower": 150,
+   "n_upper": 1094,
+   "BioSlide": {
+    "diaphragm_mm": 2.4838695526123047,
+    "upper_mm": 0.9780904054641724
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 2.4274423122406006,
+    "upper_mm": 0.97160804271698
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 2.6013174057006836,
+    "upper_mm": 1.1327118873596191
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 4.706609725952148,
+    "upper_mm": 2.9531939029693604
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 2.4884097576141357,
+    "upper_mm": 0.9193432331085205
+   },
+   "Identity": {
+    "diaphragm_mm": 16.442310333251953,
+    "upper_mm": 7.929999828338623
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 2.5138020515441895,
+    "upper_mm": 0.9658460021018982
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 3.880484104156494,
+    "upper_mm": 1.3480359315872192
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 2.5070033073425293,
+    "upper_mm": 1.0772948265075684
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.2797961235046387,
+    "upper_mm": 1.5713213682174683
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 2.5354223251342773,
+    "upper_mm": 1.0356258153915405
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.793123245239258,
+    "upper_mm": 1.3265750408172607
+   }
+  },
+  "case20": {
+   "n_lower": 107,
+   "n_upper": 566,
+   "BioSlide": {
+    "diaphragm_mm": 3.8073477745056152,
+    "upper_mm": 1.6448663473129272
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 3.7695138454437256,
+    "upper_mm": 1.6508890390396118
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 5.322096824645996,
+    "upper_mm": 2.044990062713623
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 6.371588706970215,
+    "upper_mm": 3.328606367111206
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 4.694674968719482,
+    "upper_mm": 1.6853229999542236
+   },
+   "Identity": {
+    "diaphragm_mm": 14.228567123413086,
+    "upper_mm": 14.128870010375977
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 3.845004081726074,
+    "upper_mm": 1.6223626136779785
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 4.876665115356445,
+    "upper_mm": 1.8570383787155151
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 4.2875800132751465,
+    "upper_mm": 1.8622080087661743
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 5.814317226409912,
+    "upper_mm": 2.848461151123047
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 4.12031364440918,
+    "upper_mm": 1.8224774599075317
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 4.639761447906494,
+    "upper_mm": 2.0995631217956543
+   }
+  },
+  "case21": {
+   "n_lower": 313,
+   "n_upper": 812,
+   "BioSlide": {
+    "diaphragm_mm": 0.9455358982086182,
+    "upper_mm": 0.8647186756134033
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.924932599067688,
+    "upper_mm": 0.8573082089424133
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 1.2193398475646973,
+    "upper_mm": 1.0753175020217896
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 1.8963432312011719,
+    "upper_mm": 1.6483988761901855
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.9375429153442383,
+    "upper_mm": 0.8619127869606018
+   },
+   "Identity": {
+    "diaphragm_mm": 10.923543930053711,
+    "upper_mm": 6.490400314331055
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.8926928043365479,
+    "upper_mm": 0.7732417583465576
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 1.2046281099319458,
+    "upper_mm": 0.9390365481376648
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.0511209964752197,
+    "upper_mm": 0.9398435354232788
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.6768712997436523,
+    "upper_mm": 1.2007817029953003
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.0132038593292236,
+    "upper_mm": 0.9048290252685547
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.2262938022613525,
+    "upper_mm": 1.0789716243743896
+   }
+  },
+  "case22": {
+   "n_lower": 316,
+   "n_upper": 1064,
+   "BioSlide": {
+    "diaphragm_mm": 1.7476946115493774,
+    "upper_mm": 0.7054443359375
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.7253384590148926,
+    "upper_mm": 0.6985703110694885
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 1.8158622980117798,
+    "upper_mm": 0.6858949065208435
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 2.315943479537964,
+    "upper_mm": 0.7978391647338867
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 1.6663254499435425,
+    "upper_mm": 0.6870567202568054
+   },
+   "Identity": {
+    "diaphragm_mm": 11.532635688781738,
+    "upper_mm": 12.797690391540527
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.687462568283081,
+    "upper_mm": 0.7217118144035339
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 2.159984588623047,
+    "upper_mm": 0.7389081716537476
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.8160712718963623,
+    "upper_mm": 0.7596519589424133
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.5202598571777344,
+    "upper_mm": 1.3267987966537476
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.8056061267852783,
+    "upper_mm": 0.7600561380386353
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.904100179672241,
+    "upper_mm": 1.0559394359588623
+   }
+  },
+  "case23": {
+   "n_lower": 86,
+   "n_upper": 792,
+   "BioSlide": {
+    "diaphragm_mm": 1.4118740558624268,
+    "upper_mm": 1.457796335220337
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.3916301727294922,
+    "upper_mm": 1.4592281579971313
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 4.52601432800293,
+    "upper_mm": 3.3805360794067383
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 8.857646942138672,
+    "upper_mm": 6.793509006500244
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 1.8054190874099731,
+    "upper_mm": 1.5888819694519043
+   },
+   "Identity": {
+    "diaphragm_mm": 18.91115951538086,
+    "upper_mm": 12.744912147521973
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.6477017402648926,
+    "upper_mm": 1.5305702686309814
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 5.155999183654785,
+    "upper_mm": 2.2415287494659424
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.8691986799240112,
+    "upper_mm": 1.7655445337295532
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.4543254375457764,
+    "upper_mm": 2.983592987060547
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.6903389692306519,
+    "upper_mm": 1.6988115310668945
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.430483102798462,
+    "upper_mm": 2.184741497039795
+   }
+  },
+  "case24": {
+   "n_lower": 354,
+   "n_upper": 1065,
+   "BioSlide": {
+    "diaphragm_mm": 1.1096919775009155,
+    "upper_mm": 0.7884475588798523
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.101491928100586,
+    "upper_mm": 0.785487174987793
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 2.0362279415130615,
+    "upper_mm": 1.1558160781860352
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 3.3780510425567627,
+    "upper_mm": 2.1223886013031006
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 1.0929797887802124,
+    "upper_mm": 0.7510372996330261
+   },
+   "Identity": {
+    "diaphragm_mm": 7.4211745262146,
+    "upper_mm": 9.103233337402344
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.066116452217102,
+    "upper_mm": 0.7834575176239014
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 1.1739318370819092,
+    "upper_mm": 0.8040067553520203
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.2936547994613647,
+    "upper_mm": 0.8623446226119995
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.9412884712219238,
+    "upper_mm": 1.0310356616973877
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.2424131631851196,
+    "upper_mm": 0.841201901435852
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.823744297027588,
+    "upper_mm": 0.9911776781082153
+   }
+  },
+  "case25": {
+   "n_lower": 148,
+   "n_upper": 444,
+   "BioSlide": {
+    "diaphragm_mm": 1.6744873523712158,
+    "upper_mm": 1.6170600652694702
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.6533827781677246,
+    "upper_mm": 1.6239773035049438
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 1.7182507514953613,
+    "upper_mm": 1.6121249198913574
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 3.2816162109375,
+    "upper_mm": 2.7210209369659424
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 1.6576608419418335,
+    "upper_mm": 1.4553041458129883
+   },
+   "Identity": {
+    "diaphragm_mm": 12.844253540039062,
+    "upper_mm": 14.453778266906738
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.5887415409088135,
+    "upper_mm": 1.4658362865447998
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 1.6358329057693481,
+    "upper_mm": 1.434908151626587
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.7168288230895996,
+    "upper_mm": 1.544268250465393
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 2.1463005542755127,
+    "upper_mm": 1.8241242170333862
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.7303738594055176,
+    "upper_mm": 1.5819652080535889
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.0471925735473633,
+    "upper_mm": 1.7052397727966309
+   }
+  },
+  "case26": {
+   "n_lower": 94,
+   "n_upper": 1091,
+   "BioSlide": {
+    "diaphragm_mm": 1.6796139478683472,
+    "upper_mm": 0.6388974189758301
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 1.6746103763580322,
+    "upper_mm": 0.6348515748977661
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 2.9343676567077637,
+    "upper_mm": 1.1310083866119385
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 3.084921360015869,
+    "upper_mm": 1.564194917678833
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 1.8198440074920654,
+    "upper_mm": 1.0777161121368408
+   },
+   "Identity": {
+    "diaphragm_mm": 14.069192886352539,
+    "upper_mm": 17.7700138092041
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 1.7500956058502197,
+    "upper_mm": 0.7572357058525085
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 2.203986883163452,
+    "upper_mm": 0.8004655241966248
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 2.0665831565856934,
+    "upper_mm": 0.7725242376327515
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 3.131136894226074,
+    "upper_mm": 1.3647313117980957
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.9915097951889038,
+    "upper_mm": 0.7370359301567078
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 2.6048829555511475,
+    "upper_mm": 1.1121225357055664
+   }
+  },
+  "case27": {
+   "n_lower": 330,
+   "n_upper": 765,
+   "BioSlide": {
+    "diaphragm_mm": 0.9441677927970886,
+    "upper_mm": 0.8484392762184143
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.9497280120849609,
+    "upper_mm": 0.8470944166183472
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 2.0229403972625732,
+    "upper_mm": 2.1256844997406006
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 2.759645700454712,
+    "upper_mm": 3.3495001792907715
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.9663442969322205,
+    "upper_mm": 0.9147798418998718
+   },
+   "Identity": {
+    "diaphragm_mm": 9.055623054504395,
+    "upper_mm": 9.103361129760742
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.9364845156669617,
+    "upper_mm": 0.8904914259910583
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 1.114638090133667,
+    "upper_mm": 1.023680567741394
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 1.1059788465499878,
+    "upper_mm": 1.065895915031433
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.6812448501586914,
+    "upper_mm": 2.171987295150757
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 1.1136958599090576,
+    "upper_mm": 1.0894650220870972
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.4613406658172607,
+    "upper_mm": 1.8887001276016235
+   }
+  },
+  "case28": {
+   "n_lower": 249,
+   "n_upper": 665,
+   "BioSlide": {
+    "diaphragm_mm": 0.9095419645309448,
+    "upper_mm": 0.7626780867576599
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.9009102582931519,
+    "upper_mm": 0.7618393301963806
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 1.2539182901382446,
+    "upper_mm": 0.9718292951583862
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 1.4965333938598633,
+    "upper_mm": 1.3575929403305054
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.9653255939483643,
+    "upper_mm": 0.8719906210899353
+   },
+   "Identity": {
+    "diaphragm_mm": 19.611398696899414,
+    "upper_mm": 23.760149002075195
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.8905072212219238,
+    "upper_mm": 0.8526618480682373
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.9299188256263733,
+    "upper_mm": 0.8870893716812134
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.9645521640777588,
+    "upper_mm": 0.9039477109909058
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.5084096193313599,
+    "upper_mm": 1.3163514137268066
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.9691897034645081,
+    "upper_mm": 0.9090366959571838
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 1.4383341073989868,
+    "upper_mm": 1.5916529893875122
+   }
+  },
+  "case29": {
+   "n_lower": 438,
+   "n_upper": 1451,
+   "BioSlide": {
+    "diaphragm_mm": 0.34829333424568176,
+    "upper_mm": 0.3625912368297577
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.3446698486804962,
+    "upper_mm": 0.36343613266944885
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.34561121463775635,
+    "upper_mm": 0.3649241030216217
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 0.4513806104660034,
+    "upper_mm": 0.4960642158985138
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.345594584941864,
+    "upper_mm": 0.3663243055343628
+   },
+   "Identity": {
+    "diaphragm_mm": 6.106448650360107,
+    "upper_mm": 7.67288875579834
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.5021591186523438,
+    "upper_mm": 0.47081539034843445
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.5546488165855408,
+    "upper_mm": 0.485558420419693
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.4610092341899872,
+    "upper_mm": 0.4499029517173767
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 0.701388955116272,
+    "upper_mm": 0.594771683216095
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.46466225385665894,
+    "upper_mm": 0.4306773543357849
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.5938630104064941,
+    "upper_mm": 0.5057655572891235
+   }
+  },
+  "case30": {
+   "n_lower": 410,
+   "n_upper": 987,
+   "BioSlide": {
+    "diaphragm_mm": 0.6548560261726379,
+    "upper_mm": 0.4451424479484558
+   },
+   "BioSlide_nogate": {
+    "diaphragm_mm": 0.6488239765167236,
+    "upper_mm": 0.4502998888492584
+   },
+   "Elastix_mask": {
+    "diaphragm_mm": 0.9513909816741943,
+    "upper_mm": 0.6431524753570557
+   },
+   "Elastix_raw": {
+    "diaphragm_mm": 1.206957221031189,
+    "upper_mm": 0.9949466586112976
+   },
+   "GaussianDIR": {
+    "diaphragm_mm": 0.6529980897903442,
+    "upper_mm": 1.112383246421814
+   },
+   "Identity": {
+    "diaphragm_mm": 12.24317455291748,
+    "upper_mm": 23.611230850219727
+   },
+   "convexAdam_mask": {
+    "diaphragm_mm": 0.6933996677398682,
+    "upper_mm": 0.5501413941383362
+   },
+   "convexAdam_raw": {
+    "diaphragm_mm": 0.7719911932945251,
+    "upper_mm": 0.5461325645446777
+   },
+   "multiGradICON_IO50": {
+    "diaphragm_mm": 0.7276411652565002,
+    "upper_mm": 0.5141821503639221
+   },
+   "multiGradICON_noIO": {
+    "diaphragm_mm": 1.1303147077560425,
+    "upper_mm": 0.7421742081642151
+   },
+   "uniGradICON_IO50": {
+    "diaphragm_mm": 0.7070478200912476,
+    "upper_mm": 0.5095838308334351
+   },
+   "uniGradICON_noIO": {
+    "diaphragm_mm": 0.8835651874542236,
+    "upper_mm": 0.6820446252822876
+   }
+  }
+ },
+ "methods": [
+  "BioSlide",
+  "BioSlide_nogate",
+  "Elastix_mask",
+  "Elastix_raw",
+  "GaussianDIR",
+  "Identity",
+  "convexAdam_mask",
+  "convexAdam_raw",
+  "multiGradICON_IO50",
+  "multiGradICON_noIO",
+  "uniGradICON_IO50",
+  "uniGradICON_noIO"
+ ],
+ "stats_diaphragm": {
+  "BioSlide_nogate": {
+   "p": 0.006639536470174789,
+   "wins": 7,
+   "mean": 1.2250687961777051,
+   "holm": null
+  },
+  "Elastix_mask": {
+   "p": 1.1920928955078125e-06,
+   "wins": 25,
+   "mean": 3.585328848659992,
+   "holm": 5.9604644775390625e-06
+  },
+  "Elastix_raw": {
+   "p": 1.862645149230957e-09,
+   "wins": 30,
+   "mean": 4.105662945906321,
+   "holm": 1.6763806343078613e-08
+  },
+  "GaussianDIR": {
+   "p": 0.11417667381465435,
+   "wins": 16,
+   "mean": 2.109151263535023,
+   "holm": 0.11417667381465435
+  },
+  "convexAdam_mask": {
+   "p": 0.013663241639733315,
+   "wins": 21,
+   "mean": 1.4189899663130443,
+   "holm": 0.02732648327946663
+  },
+  "convexAdam_raw": {
+   "p": 5.587935447692871e-09,
+   "wins": 29,
+   "mean": 2.7629775951306024,
+   "holm": 3.91155481338501e-08
+  },
+  "multiGradICON_IO50": {
+   "p": 0.00012333691120147705,
+   "wins": 28,
+   "mean": 1.2904477298259736,
+   "holm": 0.0004933476448059082
+  },
+  "multiGradICON_noIO": {
+   "p": 1.862645149230957e-09,
+   "wins": 30,
+   "mean": 2.451265690724055,
+   "holm": 1.6763806343078613e-08
+  },
+  "uniGradICON_IO50": {
+   "p": 0.0008718203753232956,
+   "wins": 27,
+   "mean": 1.230527439713478,
+   "holm": 0.0026154611259698868
+  },
+  "uniGradICON_noIO": {
+   "p": 4.7124922275543213e-07,
+   "wins": 29,
+   "mean": 1.8680732071399688,
+   "holm": 2.8274953365325928e-06
+  }
+ }
+}

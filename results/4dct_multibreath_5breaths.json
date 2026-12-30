@@ -1,0 +1,872 @@
+{
+  "P112_MP1": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.938054966556472,
+      "PeakInsp_ph5_Dice": 0.8920661461506851,
+      "ROI_ASD_mm": 0.772750074141217,
+      "MIND_SSD_Lung": 0.7924008543292681,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 20.232313871383667,
+      "peak_vram_GB": 2.8003153800964355,
+      "MultiPhase_Dice": 0.9604157322459597,
+      "PeakInsp_ph5_Dice": 0.944376331551232,
+      "ROI_ASD_mm": 0.3566674152454374,
+      "MIND_SSD_Lung": 0.2268754161066479,
+      "Temporal_Accel_mm_ph2": 1.2436465561389922,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.08178052508015005,
+      "min_detJ": 0.4018741250038147
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 828.5969414710999,
+      "peak_vram_GB": 4.060325622558594,
+      "MultiPhase_Dice": 0.9670050206708072,
+      "PeakInsp_ph5_Dice": 0.9537716368658332,
+      "ROI_ASD_mm": 0.25887404326523095,
+      "MIND_SSD_Lung": 0.19567478117015627,
+      "Temporal_Accel_mm_ph2": 1.5006251335144043,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.08961046198021212,
+      "min_detJ": 0.38608765602111816
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 953.3820881843567,
+      "peak_vram_GB": 4.588449001312256,
+      "MultiPhase_Dice": 0.9631529045984928,
+      "PeakInsp_ph5_Dice": 0.9517138763179975,
+      "ROI_ASD_mm": 0.30327911813217034,
+      "MIND_SSD_Lung": 0.228834701081117,
+      "Temporal_Accel_mm_ph2": 0.8164441376924515,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.09701514714269481,
+      "min_detJ": 0.10397137701511383
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9435420495107678,
+      "PeakInsp_ph5_Dice": 0.9273161353433707,
+      "Temporal_Accel_mm_ph2": 2.407590866088867,
+      "NDV_pct": 0.0005500840528432745,
+      "SDlogJ": 0.16501248064137827,
+      "min_detJ": -0.07838037610054016
+    }
+  },
+  "P112_MP2": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9560656754087188,
+      "PeakInsp_ph5_Dice": 0.9286395511921459,
+      "ROI_ASD_mm": 0.6968001749911331,
+      "MIND_SSD_Lung": 0.4603394108513991,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 21.959293127059937,
+      "peak_vram_GB": 2.8003153800964355,
+      "MultiPhase_Dice": 0.9712162028057523,
+      "PeakInsp_ph5_Dice": 0.9628698073744618,
+      "ROI_ASD_mm": 0.32980145316324005,
+      "MIND_SSD_Lung": 0.05505124665796757,
+      "Temporal_Accel_mm_ph2": 0.9482064962387085,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06162089901017932,
+      "min_detJ": 0.3180936872959137
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 735.9227766990662,
+      "peak_vram_GB": 3.411559581756592,
+      "MultiPhase_Dice": 0.9784418490752523,
+      "PeakInsp_ph5_Dice": 0.9730522548437539,
+      "ROI_ASD_mm": 0.20733637325227267,
+      "MIND_SSD_Lung": 0.05393191033767329,
+      "Temporal_Accel_mm_ph2": 0.984316623210907,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0606875479453067,
+      "min_detJ": 0.33600419759750366
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 798.5532581806183,
+      "peak_vram_GB": 4.382951736450195,
+      "MultiPhase_Dice": 0.975302226897401,
+      "PeakInsp_ph5_Dice": 0.9709189022095587,
+      "ROI_ASD_mm": 0.2616473764817735,
+      "MIND_SSD_Lung": 0.07131048457490073,
+      "Temporal_Accel_mm_ph2": 0.553815221786499,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06940011080184484,
+      "min_detJ": 0.0705399289727211
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9604287144240384,
+      "PeakInsp_ph5_Dice": 0.953951538359963,
+      "Temporal_Accel_mm_ph2": 1.5798234939575195,
+      "NDV_pct": 0.0008152278635990384,
+      "SDlogJ": 0.1371571979253395,
+      "min_detJ": -0.14082492887973785
+    }
+  },
+  "P112_MP3": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9491988178065512,
+      "PeakInsp_ph5_Dice": 0.907417096797002,
+      "ROI_ASD_mm": 0.8751298376888168,
+      "MIND_SSD_Lung": 0.572716280611025,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 17.762725114822388,
+      "peak_vram_GB": 2.8082499504089355,
+      "MultiPhase_Dice": 0.970921608925027,
+      "PeakInsp_ph5_Dice": 0.961823049167789,
+      "ROI_ASD_mm": 0.299766297573832,
+      "MIND_SSD_Lung": 0.061657090153959065,
+      "Temporal_Accel_mm_ph2": 1.1211682200431823,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.07290345947048664,
+      "min_detJ": 0.39618393778800964
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 683.2094922065735,
+      "peak_vram_GB": 3.411559581756592,
+      "MultiPhase_Dice": 0.9775397109246171,
+      "PeakInsp_ph5_Dice": 0.9701131858262169,
+      "ROI_ASD_mm": 0.19849989614065816,
+      "MIND_SSD_Lung": 0.06114674535476499,
+      "Temporal_Accel_mm_ph2": 1.1949795961380005,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06992537510660785,
+      "min_detJ": 0.3556879162788391
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 707.148864030838,
+      "peak_vram_GB": 4.382951736450195,
+      "MultiPhase_Dice": 0.9722873774020617,
+      "PeakInsp_ph5_Dice": 0.9661303401618804,
+      "ROI_ASD_mm": 0.25695166813601583,
+      "MIND_SSD_Lung": 0.08889162457651562,
+      "Temporal_Accel_mm_ph2": 0.7952312618494034,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.08561187123459889,
+      "min_detJ": 0.062492262572050095
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9619239659263354,
+      "PeakInsp_ph5_Dice": 0.9545216833911765,
+      "Temporal_Accel_mm_ph2": 1.8093658685684204,
+      "NDV_pct": 0.0026018076333371443,
+      "SDlogJ": 0.15010793651069632,
+      "min_detJ": -0.21784575283527374
+    }
+  },
+  "P112_MP4": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9549166652396699,
+      "PeakInsp_ph5_Dice": 0.9288636108931974,
+      "ROI_ASD_mm": 0.8724813885651563,
+      "MIND_SSD_Lung": 0.44567656827469665,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 26.389769315719604,
+      "peak_vram_GB": 2.8082499504089355,
+      "MultiPhase_Dice": 0.972081858386654,
+      "PeakInsp_ph5_Dice": 0.9616502889109713,
+      "ROI_ASD_mm": 0.3147592582685614,
+      "MIND_SSD_Lung": 0.05840419170757135,
+      "Temporal_Accel_mm_ph2": 1.1335238337516784,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.07266727856041104,
+      "min_detJ": 0.17955008149147034
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 699.5785827636719,
+      "peak_vram_GB": 3.411559581756592,
+      "MultiPhase_Dice": 0.9788269764959731,
+      "PeakInsp_ph5_Dice": 0.9705116839709975,
+      "ROI_ASD_mm": 0.20125164683330657,
+      "MIND_SSD_Lung": 0.05756250127322144,
+      "Temporal_Accel_mm_ph2": 1.2190423607826233,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0678329700702604,
+      "min_detJ": 0.146273672580719
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 737.1123201847076,
+      "peak_vram_GB": 4.382951736450195,
+      "MultiPhase_Dice": 0.9748988670572518,
+      "PeakInsp_ph5_Dice": 0.9667251023740063,
+      "ROI_ASD_mm": 0.26567591288897513,
+      "MIND_SSD_Lung": 0.0864071903957261,
+      "Temporal_Accel_mm_ph2": 0.611674727499485,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.07827027223278249,
+      "min_detJ": 0.06688535213470459
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9625080608623487,
+      "PeakInsp_ph5_Dice": 0.9502993361615856,
+      "Temporal_Accel_mm_ph2": 1.8125126361846924,
+      "NDV_pct": 0.008863833785388856,
+      "SDlogJ": 0.17991161301326572,
+      "min_detJ": -0.30654555559158325
+    }
+  },
+  "P112_MP5": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9593765358013275,
+      "PeakInsp_ph5_Dice": 0.9319065874654197,
+      "ROI_ASD_mm": 0.6505810466767179,
+      "MIND_SSD_Lung": 0.3638261403474543,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 23.85409665107727,
+      "peak_vram_GB": 2.8082499504089355,
+      "MultiPhase_Dice": 0.9723664639314885,
+      "PeakInsp_ph5_Dice": 0.9618215263647731,
+      "ROI_ASD_mm": 0.3103946508969726,
+      "MIND_SSD_Lung": 0.05185783840715885,
+      "Temporal_Accel_mm_ph2": 0.8459870636463165,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.057610574296493286,
+      "min_detJ": 0.35941746830940247
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 759.6054391860962,
+      "peak_vram_GB": 3.411559581756592,
+      "MultiPhase_Dice": 0.9786576474905885,
+      "PeakInsp_ph5_Dice": 0.9707292667038273,
+      "ROI_ASD_mm": 0.2044115245865809,
+      "MIND_SSD_Lung": 0.05057236635022693,
+      "Temporal_Accel_mm_ph2": 0.8689389944076538,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.057510163303027925,
+      "min_detJ": 0.2221377193927765
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 793.5622141361237,
+      "peak_vram_GB": 4.382951736450195,
+      "MultiPhase_Dice": 0.9760794708354325,
+      "PeakInsp_ph5_Dice": 0.9690299143064829,
+      "ROI_ASD_mm": 0.24948233243806803,
+      "MIND_SSD_Lung": 0.07047562673687935,
+      "Temporal_Accel_mm_ph2": 0.5107939377427101,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06717843094771923,
+      "min_detJ": 0.1089743822813034
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9614531242128765,
+      "PeakInsp_ph5_Dice": 0.9507961891182262,
+      "Temporal_Accel_mm_ph2": 1.5195449590682983,
+      "NDV_pct": 0.0009657701348215109,
+      "SDlogJ": 0.14227117199883293,
+      "min_detJ": -0.08891408145427704
+    }
+  },
+  "P107_MP1": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9142986968518014,
+      "PeakInsp_ph5_Dice": 0.8803656196343803,
+      "ROI_ASD_mm": 0.18949241620980256,
+      "MIND_SSD_Lung": 0.7388394739892747,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 14.817992210388184,
+      "peak_vram_GB": 2.033698558807373,
+      "MultiPhase_Dice": 0.9323408876948669,
+      "PeakInsp_ph5_Dice": 0.9115265444811802,
+      "ROI_ASD_mm": 0.17321959504587003,
+      "MIND_SSD_Lung": 0.3568648315138287,
+      "Temporal_Accel_mm_ph2": 1.4605360865592956,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.11971201804285972,
+      "min_detJ": 0.3189643323421478
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 601.8993685245514,
+      "peak_vram_GB": 3.031798839569092,
+      "MultiPhase_Dice": 0.9422887980935326,
+      "PeakInsp_ph5_Dice": 0.9262544418156407,
+      "ROI_ASD_mm": 0.1425044198136363,
+      "MIND_SSD_Lung": 0.3244275136126412,
+      "Temporal_Accel_mm_ph2": 2.0347227454185486,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.12360136424959266,
+      "min_detJ": 0.08629151433706284
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 631.29918217659,
+      "peak_vram_GB": 3.8164234161376953,
+      "MultiPhase_Dice": 0.9403323915603272,
+      "PeakInsp_ph5_Dice": 0.9273229296126461,
+      "ROI_ASD_mm": 0.14765606137754786,
+      "MIND_SSD_Lung": 0.3559636606110467,
+      "Temporal_Accel_mm_ph2": 0.761521252989769,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.12600776049246917,
+      "min_detJ": 0.06656483560800552
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.905146788694302,
+      "PeakInsp_ph5_Dice": 0.8862837456790629,
+      "Temporal_Accel_mm_ph2": 3.8789825439453125,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.21742165978565453,
+      "min_detJ": 0.00670447014272213
+    }
+  },
+  "P107_MP2": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.935572912602738,
+      "PeakInsp_ph5_Dice": 0.9014306406118975,
+      "ROI_ASD_mm": 0.09009243524660092,
+      "MIND_SSD_Lung": 0.43300459037224454,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 17.956844329833984,
+      "peak_vram_GB": 2.025763988494873,
+      "MultiPhase_Dice": 0.9598433230847677,
+      "PeakInsp_ph5_Dice": 0.9516124650202407,
+      "ROI_ASD_mm": 0.087763005639027,
+      "MIND_SSD_Lung": 0.04947323145137893,
+      "Temporal_Accel_mm_ph2": 1.0413966953754425,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.05998024472008163,
+      "min_detJ": 0.41715627908706665
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 437.07746148109436,
+      "peak_vram_GB": 3.031798839569092,
+      "MultiPhase_Dice": 0.9687681097195365,
+      "PeakInsp_ph5_Dice": 0.9624226934622478,
+      "ROI_ASD_mm": 0.06604222611307826,
+      "MIND_SSD_Lung": 0.05189370115598043,
+      "Temporal_Accel_mm_ph2": 1.0640017569065094,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.05945263861503661,
+      "min_detJ": 0.5020743608474731
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 460.6684687137604,
+      "peak_vram_GB": 3.8164234161376953,
+      "MultiPhase_Dice": 0.9670590300812774,
+      "PeakInsp_ph5_Dice": 0.9628110919592368,
+      "ROI_ASD_mm": 0.07031566382900428,
+      "MIND_SSD_Lung": 0.07713881797260708,
+      "Temporal_Accel_mm_ph2": 0.5991005271673202,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06982617805442343,
+      "min_detJ": 0.09655949473381042
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.946275447404401,
+      "PeakInsp_ph5_Dice": 0.940004889771433,
+      "Temporal_Accel_mm_ph2": 1.9083982706069946,
+      "NDV_pct": 0.002741932032186269,
+      "SDlogJ": 0.1612174369852284,
+      "min_detJ": -0.11485826224088669
+    }
+  },
+  "P107_MP3": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9471384764172011,
+      "PeakInsp_ph5_Dice": 0.918231005664643,
+      "ROI_ASD_mm": 0.07562349588231816,
+      "MIND_SSD_Lung": 0.3379458776778645,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 16.04504132270813,
+      "peak_vram_GB": 2.033698558807373,
+      "MultiPhase_Dice": 0.9634734717714983,
+      "PeakInsp_ph5_Dice": 0.9541231321125894,
+      "ROI_ASD_mm": 0.07691550924724505,
+      "MIND_SSD_Lung": 0.04444700334635046,
+      "Temporal_Accel_mm_ph2": 0.7574997067451477,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0506594649963729,
+      "min_detJ": 0.5556935667991638
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 534.9292974472046,
+      "peak_vram_GB": 3.031798839569092,
+      "MultiPhase_Dice": 0.9712187070379785,
+      "PeakInsp_ph5_Dice": 0.9639929501794416,
+      "ROI_ASD_mm": 0.05797232700639091,
+      "MIND_SSD_Lung": 0.0463286851429277,
+      "Temporal_Accel_mm_ph2": 0.7686926603317261,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.05334186982964953,
+      "min_detJ": 0.4512348175048828
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 566.2263011932373,
+      "peak_vram_GB": 3.8164234161376953,
+      "MultiPhase_Dice": 0.9703118938261976,
+      "PeakInsp_ph5_Dice": 0.964325195902986,
+      "ROI_ASD_mm": 0.06312080455792574,
+      "MIND_SSD_Lung": 0.06341367173526022,
+      "Temporal_Accel_mm_ph2": 0.5296906232833862,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06349700663473984,
+      "min_detJ": 0.17247623205184937
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9517956678488508,
+      "PeakInsp_ph5_Dice": 0.9423720485710605,
+      "Temporal_Accel_mm_ph2": 1.6519711017608643,
+      "NDV_pct": 0.00013466707605457788,
+      "SDlogJ": 0.1353950528329829,
+      "min_detJ": -0.06216653808951378
+    }
+  },
+  "P107_MP4": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9493372732392221,
+      "PeakInsp_ph5_Dice": 0.9327760713026839,
+      "ROI_ASD_mm": 0.103670784305616,
+      "MIND_SSD_Lung": 0.2881106709440549,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 20.236260414123535,
+      "peak_vram_GB": 2.033698558807373,
+      "MultiPhase_Dice": 0.9626625752559528,
+      "PeakInsp_ph5_Dice": 0.9570112183158171,
+      "ROI_ASD_mm": 0.10589173660290713,
+      "MIND_SSD_Lung": 0.04638867245780097,
+      "Temporal_Accel_mm_ph2": 1.0197265446186066,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.05484914005350108,
+      "min_detJ": 0.4497169852256775
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 663.35626912117,
+      "peak_vram_GB": 3.031798839569092,
+      "MultiPhase_Dice": 0.970281145224351,
+      "PeakInsp_ph5_Dice": 0.9671094706452026,
+      "ROI_ASD_mm": 0.08254395266531321,
+      "MIND_SSD_Lung": 0.046205949038267136,
+      "Temporal_Accel_mm_ph2": 1.0820194959640503,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.05430641548697645,
+      "min_detJ": 0.3259626626968384
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 663.7151086330414,
+      "peak_vram_GB": 3.8164234161376953,
+      "MultiPhase_Dice": 0.9690877953098779,
+      "PeakInsp_ph5_Dice": 0.9680652367640417,
+      "ROI_ASD_mm": 0.08220168489476513,
+      "MIND_SSD_Lung": 0.0708852108154032,
+      "Temporal_Accel_mm_ph2": 0.4510727196931839,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06140809555424766,
+      "min_detJ": 0.171812504529953
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9482257423229233,
+      "PeakInsp_ph5_Dice": 0.9418279563455241,
+      "Temporal_Accel_mm_ph2": 1.849008560180664,
+      "NDV_pct": 0.0009404809888485826,
+      "SDlogJ": 0.15934852788809872,
+      "min_detJ": -0.05385346710681915
+    }
+  },
+  "P107_MP5": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9647019006181997,
+      "PeakInsp_ph5_Dice": 0.9509397492306518,
+      "ROI_ASD_mm": 0.06228404108786777,
+      "MIND_SSD_Lung": 0.16929436143901613,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 20.873779773712158,
+      "peak_vram_GB": 2.033698558807373,
+      "MultiPhase_Dice": 0.9682562698141367,
+      "PeakInsp_ph5_Dice": 0.9570485233579622,
+      "ROI_ASD_mm": 0.06364849115420912,
+      "MIND_SSD_Lung": 0.04639207571744919,
+      "Temporal_Accel_mm_ph2": 0.8101614952087403,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06592237294303238,
+      "min_detJ": 0.42610588669776917
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 649.9939441680908,
+      "peak_vram_GB": 3.031798839569092,
+      "MultiPhase_Dice": 0.9742426973375875,
+      "PeakInsp_ph5_Dice": 0.9655509939431347,
+      "ROI_ASD_mm": 0.05046967132954171,
+      "MIND_SSD_Lung": 0.04837642899817891,
+      "Temporal_Accel_mm_ph2": 0.8262583315372467,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06433196238656942,
+      "min_detJ": 0.45044273138046265
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 646.7560982704163,
+      "peak_vram_GB": 3.8164234161376953,
+      "MultiPhase_Dice": 0.9736834271001913,
+      "PeakInsp_ph5_Dice": 0.9665441003896043,
+      "ROI_ASD_mm": 0.052896971339497195,
+      "MIND_SSD_Lung": 0.07191266119480133,
+      "Temporal_Accel_mm_ph2": 0.39573336839675904,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06704344796054487,
+      "min_detJ": 0.2094653844833374
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9562816118161042,
+      "PeakInsp_ph5_Dice": 0.9427977039655168,
+      "Temporal_Accel_mm_ph2": 1.5232956409454346,
+      "NDV_pct": 0.009480001318956705,
+      "SDlogJ": 0.19764134099746714,
+      "min_detJ": -0.1218532919883728
+    }
+  },
+  "P113_MP1": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9213350314859815,
+      "PeakInsp_ph5_Dice": 0.8823422233356868,
+      "ROI_ASD_mm": 0.3340138206219711,
+      "MIND_SSD_Lung": 0.608907894955741,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 19.736346006393433,
+      "peak_vram_GB": 2.330747127532959,
+      "MultiPhase_Dice": 0.9376628265513488,
+      "PeakInsp_ph5_Dice": 0.9217478511590388,
+      "ROI_ASD_mm": 0.25323341048504,
+      "MIND_SSD_Lung": 0.20814278390672472,
+      "Temporal_Accel_mm_ph2": 0.9493579745292664,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.08751848764508373,
+      "min_detJ": 0.5383103489875793
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 2612.0225479602814,
+      "peak_vram_GB": 3.199340343475342,
+      "MultiPhase_Dice": 0.9452093615629591,
+      "PeakInsp_ph5_Dice": 0.9322306442880347,
+      "ROI_ASD_mm": 0.216194473345357,
+      "MIND_SSD_Lung": 0.18334076139662,
+      "Temporal_Accel_mm_ph2": 1.1531032383441926,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.09875216663477028,
+      "min_detJ": 0.3838173747062683
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 2633.050055027008,
+      "peak_vram_GB": 4.066362380981445,
+      "MultiPhase_Dice": 0.9436743420345499,
+      "PeakInsp_ph5_Dice": 0.9316703114231915,
+      "ROI_ASD_mm": 0.22908914818187107,
+      "MIND_SSD_Lung": 0.20661626590622795,
+      "Temporal_Accel_mm_ph2": 0.5847225099802017,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.10609644352913827,
+      "min_detJ": 0.11213275790214539
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9114151617792435,
+      "PeakInsp_ph5_Dice": 0.8939916991097938,
+      "Temporal_Accel_mm_ph2": 2.9252431392669678,
+      "NDV_pct": 0.0009422384287231961,
+      "SDlogJ": 0.21747666992538905,
+      "min_detJ": -0.061819449067115784
+    }
+  },
+  "P113_MP2": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9265072519115625,
+      "PeakInsp_ph5_Dice": 0.8845259856024191,
+      "ROI_ASD_mm": 0.23173119357541816,
+      "MIND_SSD_Lung": 0.512439078754849,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 19.029436349868774,
+      "peak_vram_GB": 2.330747127532959,
+      "MultiPhase_Dice": 0.9525655199435789,
+      "PeakInsp_ph5_Dice": 0.9438843487302774,
+      "ROI_ASD_mm": 0.18342801015026355,
+      "MIND_SSD_Lung": 0.053937041097217135,
+      "Temporal_Accel_mm_ph2": 1.2097993969917298,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06141935298179473,
+      "min_detJ": 0.4785255491733551
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 720.0126223564148,
+      "peak_vram_GB": 3.199340343475342,
+      "MultiPhase_Dice": 0.9608069844747918,
+      "PeakInsp_ph5_Dice": 0.9536902118911244,
+      "ROI_ASD_mm": 0.14842916981628249,
+      "MIND_SSD_Lung": 0.053892851910657354,
+      "Temporal_Accel_mm_ph2": 1.3330456912517548,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06171528754219015,
+      "min_detJ": 0.36824190616607666
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 745.4882698059082,
+      "peak_vram_GB": 4.066362380981445,
+      "MultiPhase_Dice": 0.9572420457926287,
+      "PeakInsp_ph5_Dice": 0.9514891028565483,
+      "ROI_ASD_mm": 0.16235847475487658,
+      "MIND_SSD_Lung": 0.08221075394087368,
+      "Temporal_Accel_mm_ph2": 0.635646578669548,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.07571517410099661,
+      "min_detJ": 0.0942382663488388
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9351862649993057,
+      "PeakInsp_ph5_Dice": 0.9256858607175158,
+      "Temporal_Accel_mm_ph2": 2.2931618690490723,
+      "NDV_pct": 0.0005276265248406568,
+      "SDlogJ": 0.16445541049041268,
+      "min_detJ": -0.037806056439876556
+    }
+  },
+  "P113_MP3": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9277452895151218,
+      "PeakInsp_ph5_Dice": 0.8904566559978362,
+      "ROI_ASD_mm": 0.19244078572083012,
+      "MIND_SSD_Lung": 0.48015761706564164,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 19.445061206817627,
+      "peak_vram_GB": 2.330747127532959,
+      "MultiPhase_Dice": 0.9517735639429409,
+      "PeakInsp_ph5_Dice": 0.9404778080615124,
+      "ROI_ASD_mm": 0.17517208985163524,
+      "MIND_SSD_Lung": 0.05080889579322603,
+      "Temporal_Accel_mm_ph2": 1.0402232885360718,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06527377226391971,
+      "min_detJ": 0.599529504776001
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 648.978089094162,
+      "peak_vram_GB": 3.199340343475342,
+      "MultiPhase_Dice": 0.9604565834171626,
+      "PeakInsp_ph5_Dice": 0.9501346669750846,
+      "ROI_ASD_mm": 0.14066878175653424,
+      "MIND_SSD_Lung": 0.05118325166404247,
+      "Temporal_Accel_mm_ph2": 1.0739657700061798,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06478303620743397,
+      "min_detJ": 0.3994067907333374
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 676.1015954017639,
+      "peak_vram_GB": 4.066362380981445,
+      "MultiPhase_Dice": 0.957804004075516,
+      "PeakInsp_ph5_Dice": 0.9495230067300874,
+      "ROI_ASD_mm": 0.14932844286902744,
+      "MIND_SSD_Lung": 0.07282913476228714,
+      "Temporal_Accel_mm_ph2": 0.5636663287878036,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.07668650329990129,
+      "min_detJ": 0.13528478145599365
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9358230604493644,
+      "PeakInsp_ph5_Dice": 0.9243332373648808,
+      "Temporal_Accel_mm_ph2": 2.129995584487915,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.16343112266106374,
+      "min_detJ": 0.01956523209810257
+    }
+  },
+  "P113_MP4": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9362342821224432,
+      "PeakInsp_ph5_Dice": 0.9119028140444464,
+      "ROI_ASD_mm": 0.22263407766011975,
+      "MIND_SSD_Lung": 0.35394669075806934,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 19.35605525970459,
+      "peak_vram_GB": 2.330747127532959,
+      "MultiPhase_Dice": 0.9506138809640764,
+      "PeakInsp_ph5_Dice": 0.9416754123947149,
+      "ROI_ASD_mm": 0.1880376316675853,
+      "MIND_SSD_Lung": 0.054001778157220945,
+      "Temporal_Accel_mm_ph2": 0.991350382566452,
+      "NDV_pct": 0.004459571310329081,
+      "SDlogJ": 0.09759453319613272,
+      "min_detJ": -0.23618707060813904
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 1702.6042981147766,
+      "peak_vram_GB": 3.199340343475342,
+      "MultiPhase_Dice": 0.9584929308710571,
+      "PeakInsp_ph5_Dice": 0.9510822137708874,
+      "ROI_ASD_mm": 0.15430069389191137,
+      "MIND_SSD_Lung": 0.05357959783739514,
+      "Temporal_Accel_mm_ph2": 1.0849973618984223,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.06959845143043919,
+      "min_detJ": 0.0782676711678505
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 1740.7238059043884,
+      "peak_vram_GB": 4.066362380981445,
+      "MultiPhase_Dice": 0.9560578422869808,
+      "PeakInsp_ph5_Dice": 0.9520169301200656,
+      "ROI_ASD_mm": 0.16202227662830798,
+      "MIND_SSD_Lung": 0.08147196471691132,
+      "Temporal_Accel_mm_ph2": 0.5394981592893601,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0787524862595595,
+      "min_detJ": 0.07318073511123657
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9315476829476036,
+      "PeakInsp_ph5_Dice": 0.9206788230067904,
+      "Temporal_Accel_mm_ph2": 2.140533447265625,
+      "NDV_pct": 0.0055298684248080605,
+      "SDlogJ": 0.2072764005941622,
+      "min_detJ": -0.21531759202480316
+    }
+  },
+  "P113_MP5": {
+    "Identity": {
+      "cycle_runtime_s": 0.0,
+      "peak_vram_GB": 0.0,
+      "MultiPhase_Dice": 0.9320316929812429,
+      "PeakInsp_ph5_Dice": 0.9041460333784191,
+      "ROI_ASD_mm": 0.3361601735504667,
+      "MIND_SSD_Lung": 0.4770503325594796,
+      "Temporal_Accel_mm_ph2": 0.0,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0,
+      "min_detJ": 1.0
+    },
+    "convexAdam_9xPairwise": {
+      "cycle_runtime_s": 19.629231929779053,
+      "peak_vram_GB": 2.330747127532959,
+      "MultiPhase_Dice": 0.9492602138131896,
+      "PeakInsp_ph5_Dice": 0.9417792840952829,
+      "ROI_ASD_mm": 0.2261933029658002,
+      "MIND_SSD_Lung": 0.06361240438289112,
+      "Temporal_Accel_mm_ph2": 1.0918109595775605,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.09444070984196301,
+      "min_detJ": 0.42934751510620117
+    },
+    "BioSlide_3DGS_9xPairwise": {
+      "cycle_runtime_s": 736.3333542346954,
+      "peak_vram_GB": 3.199340343475342,
+      "MultiPhase_Dice": 0.9576050478903704,
+      "PeakInsp_ph5_Dice": 0.9519757615774144,
+      "ROI_ASD_mm": 0.18443045000227523,
+      "MIND_SSD_Lung": 0.06226216877500216,
+      "Temporal_Accel_mm_ph2": 1.2203690588474274,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.08918586701727821,
+      "min_detJ": 0.43058618903160095
+    },
+    "BioSlide_4DGS_JointPeriodic": {
+      "cycle_runtime_s": 768.8336040973663,
+      "peak_vram_GB": 4.066362380981445,
+      "MultiPhase_Dice": 0.9554713116831193,
+      "PeakInsp_ph5_Dice": 0.9520878697060029,
+      "ROI_ASD_mm": 0.20257219391139267,
+      "MIND_SSD_Lung": 0.08817990620930989,
+      "Temporal_Accel_mm_ph2": 0.5448783278465271,
+      "NDV_pct": 0.0,
+      "SDlogJ": 0.0935474461298764,
+      "min_detJ": 0.07140187919139862
+    },
+    "convexAdam_auto": {
+      "MultiPhase_Dice": 0.9297220706854539,
+      "PeakInsp_ph5_Dice": 0.9223530889460504,
+      "Temporal_Accel_mm_ph2": 2.3554205894470215,
+      "NDV_pct": 0.000590175234830726,
+      "SDlogJ": 0.18797202311700845,
+      "min_detJ": -0.0972435399889946
+    }
+  }
+}

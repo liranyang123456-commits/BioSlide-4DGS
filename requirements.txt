@@ -1,0 +1,20 @@
+# Environment of the experiments (Section 4.1): Python 3.10.16, CUDA 12.4, NVIDIA driver 560.35.03, NVIDIA A100 40 GB.
+# Versions below are those installed on the GPU server.
+
+# BioSlide-4DGS, bioslide_register.py and the tables
+torch==2.5.1          # built for CUDA 12.4 (pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124)
+numpy==2.2.6
+scipy==1.13.1
+SimpleITK==2.6.0      # also the elastix baseline (SimpleITK-SimpleElastix build)
+nibabel==5.4.2
+
+# figures
+matplotlib==3.10.3
+pillow==11.0.0
+opencv-python==4.11.0.86
+
+# Baselines (not needed for BioSlide-4DGS):
+#   uniGradICON / multiGradICON ran in a separate environment: Python 3.10.16, torch 2.5.1, numpy 1.26.4,
+#   unigradicon==1.0.6, icon_registration==1.1.9, itk==6.0b2.
+#   VoxelMorph, LapIRN, TransMorph, CorrMLP, IDIR, GaussianDIR, convexAdam and corrfield were run from the public
+#   repositories of their authors (see Section 4.2 and the supplement); timm==1.0.32, einops==0.8.2, monai==1.6.2.
