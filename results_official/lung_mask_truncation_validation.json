@@ -1,0 +1,3482 @@
+{
+ "test/scans/case_021_exp.nii.gz": {
+  "post30": {
+   "old": 0.04972393615138681,
+   "new": 0.9354427749076578,
+   "vr_old": 0.02983168327357277,
+   "vr_new": 0.965751957974732,
+   "same": false,
+   "slices_with_truncated_lung": 230
+  },
+  "post10": {
+   "old": 0.4490138041229012,
+   "new": 0.9258355418793689,
+   "vr_old": 0.30465672324213616,
+   "vr_new": 0.9875418482891253,
+   "same": false,
+   "slices_with_truncated_lung": 112
+  },
+  "ant30": {
+   "old": 0.16848591988631365,
+   "new": 0.9439859178172617,
+   "vr_old": 0.09689153582073856,
+   "vr_new": 0.9642015913285129,
+   "same": false,
+   "slices_with_truncated_lung": 231
+  },
+  "ant20": {
+   "old": 0.26192842274894246,
+   "new": 0.9381386201875992,
+   "vr_old": 0.16083421887463073,
+   "vr_new": 0.9843642419723192,
+   "same": false,
+   "slices_with_truncated_lung": 184
+  },
+  "post20": {
+   "old": 0.1704485255690645,
+   "new": 0.9366117552271787,
+   "vr_old": 0.09992889906154617,
+   "vr_new": 0.9697460923945566,
+   "same": false,
+   "slices_with_truncated_lung": 180
+  },
+  "ant10": {
+   "old": 0.40259785646616336,
+   "new": 0.9385470547363545,
+   "vr_old": 0.26314364048954736,
+   "vr_new": 0.9781187884919622,
+   "same": false,
+   "slices_with_truncated_lung": 154
+  },
+  "post0": {
+   "old": 0.9289501153247254,
+   "new": 0.9289501153247254,
+   "vr_old": 0.9901104789702311,
+   "vr_new": 0.9901104789702311,
+   "same": true,
+   "slices_with_truncated_lung": 41
+  }
+ },
+ "test/scans/case_021_insp.nii.gz": {
+  "ant30": {
+   "old": 0.17689664275413358,
+   "new": 0.9656459326510441,
+   "vr_old": 0.10119021928165392,
+   "vr_new": 1.006166899818979,
+   "same": false,
+   "slices_with_truncated_lung": 278
+  },
+  "post30": {
+   "old": 0.047074225053628946,
+   "new": 0.9291322831353135,
+   "vr_old": 0.028299032485508607,
+   "vr_new": 1.0654828309162132,
+   "same": false,
+   "slices_with_truncated_lung": 235
+  },
+  "ant20": {
+   "old": 0.27426535371354,
+   "new": 0.9680956626335526,
+   "vr_old": 0.16911578284364273,
+   "vr_new": 1.0085121235514212,
+   "same": false,
+   "slices_with_truncated_lung": 254
+  },
+  "post20": {
+   "old": 0.1271059568188216,
+   "new": 0.9360794464246786,
+   "vr_old": 0.07397079554707102,
+   "vr_new": 1.0696958279843751,
+   "same": false,
+   "slices_with_truncated_lung": 207
+  },
+  "post0": {
+   "old": 0.9546248379863956,
+   "new": 0.9546248379863956,
+   "vr_old": 1.08334688382938,
+   "vr_new": 1.08334688382938,
+   "same": true,
+   "slices_with_truncated_lung": 65
+  },
+  "post10": {
+   "old": 0.3549223597433372,
+   "new": 0.944838570140351,
+   "vr_old": 0.22784395293558599,
+   "vr_new": 1.0692386391916013,
+   "same": false,
+   "slices_with_truncated_lung": 162
+  },
+  "ant10": {
+   "old": 0.35163331507772677,
+   "new": 0.9705618763484791,
+   "vr_old": 0.22533912732851602,
+   "vr_new": 1.0102447993937573,
+   "same": false,
+   "slices_with_truncated_lung": 220
+  }
+ },
+ "test/scans/case_022_exp.nii.gz": {
+  "post30": {
+   "old": 0.006820202457836328,
+   "new": 0.6880110112792737,
+   "vr_old": 0.010452151309939121,
+   "vr_new": 0.5518872699911075,
+   "same": false,
+   "slices_with_truncated_lung": 147
+  },
+  "ant30": {
+   "old": 0.11780466449096554,
+   "new": 0.9572927246641157,
+   "vr_old": 0.06436696302546924,
+   "vr_new": 0.9610777022619175,
+   "same": false,
+   "slices_with_truncated_lung": 235
+  },
+  "post10": {
+   "old": 0.4337363308164254,
+   "new": 0.9586309049821327,
+   "vr_old": 0.28999502843994374,
+   "vr_new": 0.9872994223750542,
+   "same": false,
+   "slices_with_truncated_lung": 171
+  },
+  "post0": {
+   "old": 0.9639889934020303,
+   "new": 0.9639889934020303,
+   "vr_old": 0.9970749586693388,
+   "vr_new": 0.9970749586693388,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post20": {
+   "old": 0.012119086351513979,
+   "new": 0.6807967333891286,
+   "vr_old": 0.012184111380100815,
+   "vr_new": 0.539553218643741,
+   "same": false,
+   "slices_with_truncated_lung": 119
+  },
+  "ant20": {
+   "old": 0.10915520273977626,
+   "new": 0.9589379297118181,
+   "vr_old": 0.059325313518383764,
+   "vr_new": 0.9633086742202944,
+   "same": false,
+   "slices_with_truncated_lung": 223
+  },
+  "ant10": {
+   "old": 0.48533789658339965,
+   "new": 0.9643625354903569,
+   "vr_old": 0.33472250603292325,
+   "vr_new": 0.9721169939469158,
+   "same": false,
+   "slices_with_truncated_lung": 132
+  }
+ },
+ "test/scans/case_023_exp.nii.gz": {
+  "post30": {
+   "old": 0.024466923989931937,
+   "new": 0.937483352672941,
+   "vr_old": 0.012442050393203586,
+   "vr_new": 0.9170986375600437,
+   "same": false,
+   "slices_with_truncated_lung": 420
+  },
+  "ant30": {
+   "old": 0.030290748149204516,
+   "new": 0.9463683540313772,
+   "vr_old": 0.019410455707663567,
+   "vr_new": 0.9297813597903503,
+   "same": false,
+   "slices_with_truncated_lung": 262
+  },
+  "ant10": {
+   "old": 0.4469273933236179,
+   "new": 0.9564692655680797,
+   "vr_old": 0.3017743086490344,
+   "vr_new": 0.9446487063902592,
+   "same": false,
+   "slices_with_truncated_lung": 120
+  },
+  "ant20": {
+   "old": 0.32022593917762937,
+   "new": 0.9523867268049832,
+   "vr_old": 0.1960871660456752,
+   "vr_new": 0.9385618072614864,
+   "same": false,
+   "slices_with_truncated_lung": 162
+  },
+  "post20": {
+   "old": 0.02556962057612014,
+   "new": 0.9426372199377064,
+   "vr_old": 0.013006665512241644,
+   "vr_new": 0.9226268166040779,
+   "same": false,
+   "slices_with_truncated_lung": 384
+  },
+  "post0": {
+   "old": 0.9615358903143859,
+   "new": 0.9615358903143859,
+   "vr_old": 0.9535005957726048,
+   "vr_new": 0.9535005957726048,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post10": {
+   "old": 0.2848358205555967,
+   "new": 0.9552138076771403,
+   "vr_old": 0.17669404655026866,
+   "vr_new": 0.9424464126992634,
+   "same": false,
+   "slices_with_truncated_lung": 230
+  }
+ },
+ "test/scans/case_023_insp.nii.gz": {
+  "post20": {
+   "old": 0.060102381180826385,
+   "new": 0.9631463970771675,
+   "vr_old": 0.04963803746401109,
+   "vr_new": 0.9827855515140026,
+   "same": false,
+   "slices_with_truncated_lung": 279
+  },
+  "post10": {
+   "old": 0.3417243998883211,
+   "new": 0.9701656819733299,
+   "vr_old": 0.23360186680004344,
+   "vr_new": 1.001172089844202,
+   "same": false,
+   "slices_with_truncated_lung": 212
+  },
+  "ant20": {
+   "old": 0.2717408301770015,
+   "new": 0.969238079239759,
+   "vr_old": 0.1691341607280663,
+   "vr_new": 1.0048669901062885,
+   "same": false,
+   "slices_with_truncated_lung": 233
+  },
+  "ant10": {
+   "old": 0.548811194518532,
+   "new": 0.9718739208028002,
+   "vr_old": 0.40326331358034856,
+   "vr_new": 1.0079372819618535,
+   "same": false,
+   "slices_with_truncated_lung": 139
+  },
+  "post0": {
+   "old": 0.9778480564901357,
+   "new": 0.9778480564901357,
+   "vr_old": 1.0190687338384972,
+   "vr_new": 1.0190687338384972,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post30": {
+   "old": 2.329788560039234e-06,
+   "new": 0.9536138796960855,
+   "vr_old": 0.021283506056103275,
+   "vr_new": 0.9685470467796949,
+   "same": false,
+   "slices_with_truncated_lung": 358
+  },
+  "ant30": {
+   "old": 0.19114544843802486,
+   "new": 0.965933043125038,
+   "vr_old": 0.1117382573680201,
+   "vr_new": 1.001538583009861,
+   "same": false,
+   "slices_with_truncated_lung": 261
+  }
+ },
+ "test/scans/case_022_insp.nii.gz": {
+  "ant20": {
+   "old": 0.1047383363032061,
+   "new": 0.9735215890904514,
+   "vr_old": 0.06200431595519852,
+   "vr_new": 1.005591332418384,
+   "same": false,
+   "slices_with_truncated_lung": 232
+  },
+  "post30": {
+   "old": 0.02056194996592175,
+   "new": 0.9405435914388499,
+   "vr_old": 0.015263776901336535,
+   "vr_new": 1.0437753601698707,
+   "same": false,
+   "slices_with_truncated_lung": 320
+  },
+  "ant30": {
+   "old": 0.03752978341095342,
+   "new": 0.9705993703788053,
+   "vr_old": 0.023884736148202246,
+   "vr_new": 1.0026764279292955,
+   "same": false,
+   "slices_with_truncated_lung": 258
+  },
+  "post20": {
+   "old": 0.17783835801910705,
+   "new": 0.9502641127684862,
+   "vr_old": 0.10344196902924628,
+   "vr_new": 1.045031802839812,
+   "same": false,
+   "slices_with_truncated_lung": 278
+  },
+  "post10": {
+   "old": 0.4191898374302619,
+   "new": 0.9568566921040771,
+   "vr_old": 0.27841307948277694,
+   "vr_new": 1.0483691671858144,
+   "same": false,
+   "slices_with_truncated_lung": 236
+  },
+  "ant10": {
+   "old": 0.46892802107101866,
+   "new": 0.9706264298813086,
+   "vr_old": 0.3214986681620636,
+   "vr_new": 1.0232455271032646,
+   "same": false,
+   "slices_with_truncated_lung": 151
+  },
+  "post0": {
+   "old": 0.9634618899652714,
+   "new": 0.9634618899652714,
+   "vr_old": 1.0606415140310228,
+   "vr_new": 1.0606415140310228,
+   "same": true,
+   "slices_with_truncated_lung": 28
+  }
+ },
+ "test/scans/case_024_exp.nii.gz": {
+  "ant30": {
+   "old": 0.041502394848103544,
+   "new": 0.9671790380229752,
+   "vr_old": 0.027379344129149517,
+   "vr_new": 0.9715268784173273,
+   "same": false,
+   "slices_with_truncated_lung": 237
+  },
+  "post10": {
+   "old": 0.5703009279428422,
+   "new": 0.9747868594872988,
+   "vr_old": 0.4169409132120604,
+   "vr_new": 0.9888693840544763,
+   "same": false,
+   "slices_with_truncated_lung": 133
+  },
+  "post20": {
+   "old": 0.16466238232099656,
+   "new": 0.9663897131014901,
+   "vr_old": 0.09664325350498686,
+   "vr_new": 0.9763105673123024,
+   "same": false,
+   "slices_with_truncated_lung": 237
+  },
+  "post0": {
+   "old": 0.9800446727425853,
+   "new": 0.9800446727425853,
+   "vr_old": 0.9984388940540064,
+   "vr_new": 0.9984388940540064,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post30": {
+   "old": 0.004151938648642825,
+   "new": 0.9570424944360112,
+   "vr_old": 0.008508740087835455,
+   "vr_new": 0.9652620492553414,
+   "same": false,
+   "slices_with_truncated_lung": 326
+  },
+  "ant10": {
+   "old": 0.40094001670971263,
+   "new": 0.974157354591473,
+   "vr_old": 0.26316301806342923,
+   "vr_new": 0.9873608040355987,
+   "same": false,
+   "slices_with_truncated_lung": 145
+  },
+  "ant20": {
+   "old": 0.17095129004679754,
+   "new": 0.9701248265711021,
+   "vr_old": 0.10026869738271171,
+   "vr_new": 0.981902687183093,
+   "same": false,
+   "slices_with_truncated_lung": 203
+  }
+ },
+ "test/scans/case_024_insp.nii.gz": {
+  "post30": {
+   "old": 0.036858048480976235,
+   "new": 0.9607528943667768,
+   "vr_old": 0.01949393607966193,
+   "vr_new": 0.9784618511790026,
+   "same": false,
+   "slices_with_truncated_lung": 293
+  },
+  "ant20": {
+   "old": 0.1890297301976578,
+   "new": 0.9733210825959816,
+   "vr_old": 0.11051750802437506,
+   "vr_new": 1.0021756113131788,
+   "same": false,
+   "slices_with_truncated_lung": 208
+  },
+  "ant30": {
+   "old": 0.09407993541997102,
+   "new": 0.9711597154994498,
+   "vr_old": 0.05284280729476636,
+   "vr_new": 0.9955905878906713,
+   "same": false,
+   "slices_with_truncated_lung": 248
+  },
+  "post20": {
+   "old": 0.14806858034918954,
+   "new": 0.9681954049068255,
+   "vr_old": 0.08569371617340403,
+   "vr_new": 0.988528137254325,
+   "same": false,
+   "slices_with_truncated_lung": 263
+  },
+  "post10": {
+   "old": 0.4688627236556771,
+   "new": 0.9748456394092733,
+   "vr_old": 0.32235671947597255,
+   "vr_new": 1.0002588548087765,
+   "same": false,
+   "slices_with_truncated_lung": 196
+  },
+  "ant10": {
+   "old": 0.34565441336892844,
+   "new": 0.9762468483467156,
+   "vr_old": 0.21970772809360142,
+   "vr_new": 1.0060068258209975,
+   "same": false,
+   "slices_with_truncated_lung": 186
+  },
+  "post0": {
+   "old": 0.9821849692190346,
+   "new": 0.9821849692190346,
+   "vr_old": 1.017534786604876,
+   "vr_new": 1.017534786604876,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_025_exp.nii.gz": {
+  "ant30": {
+   "old": 0.003517839847761441,
+   "new": 0.6248930296986185,
+   "vr_old": 0.005604884060340111,
+   "vr_new": 0.4698235822119813,
+   "same": false,
+   "slices_with_truncated_lung": 121
+  },
+  "ant10": {
+   "old": 0.41212644926700737,
+   "new": 0.9562611286984218,
+   "vr_old": 0.26725039527029104,
+   "vr_new": 0.9464993201966201,
+   "same": false,
+   "slices_with_truncated_lung": 184
+  },
+  "post30": {
+   "old": 0.0144584295521,
+   "new": 0.6723342010887574,
+   "vr_old": 0.00955400709339773,
+   "vr_new": 0.521719800843808,
+   "same": false,
+   "slices_with_truncated_lung": 124
+  },
+  "post10": {
+   "old": 0.28430626526891345,
+   "new": 0.9579928049461555,
+   "vr_old": 0.17236333687402824,
+   "vr_new": 0.9502185994242522,
+   "same": false,
+   "slices_with_truncated_lung": 189
+  },
+  "ant20": {
+   "old": 0.0030652757857631764,
+   "new": 0.6375244258669573,
+   "vr_old": 0.004880306353006554,
+   "vr_new": 0.48952046685934475,
+   "same": false,
+   "slices_with_truncated_lung": 123
+  },
+  "post20": {
+   "old": 0.017821795465372978,
+   "new": 0.6626914774465744,
+   "vr_old": 0.010520106184249336,
+   "vr_new": 0.5097140619543733,
+   "same": false,
+   "slices_with_truncated_lung": 113
+  },
+  "post0": {
+   "old": 0.9637165275722389,
+   "new": 0.9637165275722389,
+   "vr_old": 0.9603837059305124,
+   "vr_new": 0.9603837059305124,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_026_exp.nii.gz": {
+  "post10": {
+   "old": 0.1686852246595193,
+   "new": 0.9733154328612793,
+   "vr_old": 0.09941019534320997,
+   "vr_new": 0.9803433081010692,
+   "same": false,
+   "slices_with_truncated_lung": 123
+  },
+  "ant10": {
+   "old": 0.40671945668455417,
+   "new": 0.9747904424710994,
+   "vr_old": 0.265753349010368,
+   "vr_new": 0.9831191930162032,
+   "same": false,
+   "slices_with_truncated_lung": 99
+  },
+  "post20": {
+   "old": 0.00010870113786798247,
+   "new": 0.9642590074441358,
+   "vr_old": 0.006176946604046525,
+   "vr_new": 0.9658145587923184,
+   "same": false,
+   "slices_with_truncated_lung": 159
+  },
+  "post30": {
+   "old": 0.0001321656602146748,
+   "new": 0.9594846050221452,
+   "vr_old": 0.007520346468575922,
+   "vr_new": 0.9628294510971399,
+   "same": false,
+   "slices_with_truncated_lung": 210
+  },
+  "ant20": {
+   "old": 0.17763220084757056,
+   "new": 0.970700021787686,
+   "vr_old": 0.10538871949300413,
+   "vr_new": 0.9761332248975861,
+   "same": false,
+   "slices_with_truncated_lung": 162
+  },
+  "ant30": {
+   "old": 0.08197660591122354,
+   "new": 0.9678056499613386,
+   "vr_old": 0.05029677338775835,
+   "vr_new": 0.9732023991665933,
+   "same": false,
+   "slices_with_truncated_lung": 180
+  },
+  "post0": {
+   "old": 0.980477483525738,
+   "new": 0.980477483525738,
+   "vr_old": 0.9951330813925278,
+   "vr_new": 0.9951330813925278,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_025_insp.nii.gz": {
+  "post30": {
+   "old": 0.006977366799826731,
+   "new": 0.9586385376852199,
+   "vr_old": 0.013655899388175458,
+   "vr_new": 0.9900275496373724,
+   "same": false,
+   "slices_with_truncated_lung": 313
+  },
+  "ant30": {
+   "old": 0.14059249239093677,
+   "new": 0.9613060639547452,
+   "vr_old": 0.11147863871118094,
+   "vr_new": 0.9891565993339397,
+   "same": false,
+   "slices_with_truncated_lung": 297
+  },
+  "post0": {
+   "old": 0.97717256538557,
+   "new": 0.97717256538557,
+   "vr_old": 1.0182284871831675,
+   "vr_new": 1.0182284871831675,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post20": {
+   "old": 0.07686753129957344,
+   "new": 0.9656122776397446,
+   "vr_old": 0.050508034337384274,
+   "vr_new": 0.997072322194561,
+   "same": false,
+   "slices_with_truncated_lung": 281
+  },
+  "ant10": {
+   "old": 0.3810133167609457,
+   "new": 0.9699030519334044,
+   "vr_old": 0.27276458815210747,
+   "vr_new": 1.0003229827063433,
+   "same": false,
+   "slices_with_truncated_lung": 201
+  },
+  "ant20": {
+   "old": 0.19730208979128666,
+   "new": 0.9652685650000531,
+   "vr_old": 0.14413290011667762,
+   "vr_new": 0.9931950169066877,
+   "same": false,
+   "slices_with_truncated_lung": 277
+  },
+  "post10": {
+   "old": 0.29459880937988914,
+   "new": 0.9708671320892162,
+   "vr_old": 0.18618437355435968,
+   "vr_new": 1.0064560684343253,
+   "same": false,
+   "slices_with_truncated_lung": 217
+  }
+ },
+ "test/scans/case_027_exp.nii.gz": {
+  "ant10": {
+   "old": 0.32752009320244013,
+   "new": 0.9695247457176033,
+   "vr_old": 0.20445459798748933,
+   "vr_new": 1.0054902306822326,
+   "same": false,
+   "slices_with_truncated_lung": 141
+  },
+  "post20": {
+   "old": 0.11396676051940399,
+   "new": 0.9600014938097342,
+   "vr_old": 0.06282308346653953,
+   "vr_new": 1.002461977808314,
+   "same": false,
+   "slices_with_truncated_lung": 137
+  },
+  "post10": {
+   "old": 0.34492453349768554,
+   "new": 0.9674064405902313,
+   "vr_old": 0.2173081589129963,
+   "vr_new": 1.0106344260410947,
+   "same": false,
+   "slices_with_truncated_lung": 96
+  },
+  "ant20": {
+   "old": 0.041841761980416836,
+   "new": 0.9740495340679588,
+   "vr_old": 0.022333838026353414,
+   "vr_new": 0.9844513924371048,
+   "same": false,
+   "slices_with_truncated_lung": 189
+  },
+  "ant30": {
+   "old": 0.00776515176215734,
+   "new": 0.661885005742681,
+   "vr_old": 0.005663389036004098,
+   "vr_new": 0.510806737832829,
+   "same": false,
+   "slices_with_truncated_lung": 107
+  },
+  "post30": {
+   "old": 0.004094360159281575,
+   "new": 0.9511883314133616,
+   "vr_old": 0.0038645384635003135,
+   "vr_new": 0.996030760598621,
+   "same": false,
+   "slices_with_truncated_lung": 171
+  },
+  "post0": {
+   "old": 0.9751790958423824,
+   "new": 0.9751790958423824,
+   "vr_old": 1.0247658652285307,
+   "vr_new": 1.0247658652285307,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_026_insp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.954769575518962,
+   "vr_old": 0.02574593187355548,
+   "vr_new": 0.9733890532312846,
+   "same": false,
+   "slices_with_truncated_lung": 296
+  },
+  "post10": {
+   "old": 0.1611904575708289,
+   "new": 0.9731823597186945,
+   "vr_old": 0.09439922235631376,
+   "vr_new": 1.0028572752162979,
+   "same": false,
+   "slices_with_truncated_lung": 189
+  },
+  "ant10": {
+   "old": 0.333399466410488,
+   "new": 0.9723356198662945,
+   "vr_old": 0.21313539092727904,
+   "vr_new": 1.0074810321908443,
+   "same": false,
+   "slices_with_truncated_lung": 173
+  },
+  "ant30": {
+   "old": 0.14202910873970778,
+   "new": 0.9683876397739569,
+   "vr_old": 0.08262405498809026,
+   "vr_new": 0.9938264975394211,
+   "same": false,
+   "slices_with_truncated_lung": 258
+  },
+  "ant20": {
+   "old": 0.1888861127849385,
+   "new": 0.9716833913789361,
+   "vr_old": 0.11196465188610434,
+   "vr_new": 0.997502167540564,
+   "same": false,
+   "slices_with_truncated_lung": 230
+  },
+  "post20": {
+   "old": 0.015518694862326498,
+   "new": 0.9630152569386855,
+   "vr_old": 0.029972518785235967,
+   "vr_new": 0.9834684682323797,
+   "same": false,
+   "slices_with_truncated_lung": 268
+  },
+  "post0": {
+   "old": 0.9791126440892721,
+   "new": 0.9791126440892721,
+   "vr_old": 1.0203616309291998,
+   "vr_new": 1.0203616309291998,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_027_insp.nii.gz": {
+  "ant20": {
+   "old": 0.20612500398773412,
+   "new": 0.9764201241748492,
+   "vr_old": 0.12275231746192601,
+   "vr_new": 0.9900050581866182,
+   "same": false,
+   "slices_with_truncated_lung": 275
+  },
+  "ant30": {
+   "old": 0.09348045292536843,
+   "new": 0.972320267692571,
+   "vr_old": 0.050051275621894445,
+   "vr_new": 0.9805230994962549,
+   "same": false,
+   "slices_with_truncated_lung": 316
+  },
+  "post30": {
+   "old": 0.024710098510741827,
+   "new": 0.9577524958892742,
+   "vr_old": 0.03132274787590199,
+   "vr_new": 0.9871500594961203,
+   "same": false,
+   "slices_with_truncated_lung": 249
+  },
+  "post20": {
+   "old": 0.13598194922821788,
+   "new": 0.9659191769753986,
+   "vr_old": 0.09492989075493803,
+   "vr_new": 0.9956446890348128,
+   "same": false,
+   "slices_with_truncated_lung": 212
+  },
+  "post0": {
+   "old": 0.9804901019673422,
+   "new": 0.9804901019673422,
+   "vr_old": 1.024397651504505,
+   "vr_new": 1.024397651504505,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.3280251897368299,
+   "new": 0.9740187326004819,
+   "vr_old": 0.2073250315985085,
+   "vr_new": 1.0086421819669757,
+   "same": false,
+   "slices_with_truncated_lung": 179
+  },
+  "post10": {
+   "old": 0.36226414115810535,
+   "new": 0.973603872610167,
+   "vr_old": 0.2331267402066784,
+   "vr_new": 1.0084385284856294,
+   "same": false,
+   "slices_with_truncated_lung": 136
+  }
+ },
+ "test/scans/case_028_exp.nii.gz": {
+  "post30": {
+   "old": 0.0012869440086636923,
+   "new": 0.6535089187316298,
+   "vr_old": 0.012170172191794707,
+   "vr_new": 0.514088419566874,
+   "same": false,
+   "slices_with_truncated_lung": 148
+  },
+  "ant20": {
+   "old": 0.14441983111644024,
+   "new": 0.9677029903444099,
+   "vr_old": 0.08814931632000067,
+   "vr_new": 0.9713922801450151,
+   "same": false,
+   "slices_with_truncated_lung": 170
+  },
+  "ant30": {
+   "old": 0.05434248852868448,
+   "new": 0.9635813543439126,
+   "vr_old": 0.037912369613843734,
+   "vr_new": 0.9625141218585954,
+   "same": false,
+   "slices_with_truncated_lung": 193
+  },
+  "post20": {
+   "old": 0.0010530868037905055,
+   "new": 0.6603602093310253,
+   "vr_old": 0.00993669266287732,
+   "vr_new": 0.517478863073172,
+   "same": false,
+   "slices_with_truncated_lung": 96
+  },
+  "post10": {
+   "old": 0.09416933975716309,
+   "new": 0.9666348748629868,
+   "vr_old": 0.05772277531669645,
+   "vr_new": 0.9690144003288758,
+   "same": false,
+   "slices_with_truncated_lung": 173
+  },
+  "ant10": {
+   "old": 0.47609466528221306,
+   "new": 0.9731146395551875,
+   "vr_old": 0.3277320760851894,
+   "vr_new": 0.9805547065517802,
+   "same": false,
+   "slices_with_truncated_lung": 123
+  },
+  "post0": {
+   "old": 0.9776242496960079,
+   "new": 0.9776242496960079,
+   "vr_old": 0.9896257944616142,
+   "vr_new": 0.9896257944616142,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_028_insp.nii.gz": {
+  "ant30": {
+   "old": 0.16690099782753853,
+   "new": 0.9631860175893466,
+   "vr_old": 0.10814412616445619,
+   "vr_new": 0.9891627900311738,
+   "same": false,
+   "slices_with_truncated_lung": 205
+  },
+  "post20": {
+   "old": 0.001957218880086299,
+   "new": 0.9506581418448004,
+   "vr_old": 0.025029696249787885,
+   "vr_new": 0.9674572894029548,
+   "same": false,
+   "slices_with_truncated_lung": 350
+  },
+  "ant20": {
+   "old": 0.32177860941500885,
+   "new": 0.9664608991899029,
+   "vr_old": 0.212956680459858,
+   "vr_new": 0.9951190260031919,
+   "same": false,
+   "slices_with_truncated_lung": 171
+  },
+  "post10": {
+   "old": 0.14398282789272554,
+   "new": 0.9611541492219912,
+   "vr_old": 0.10327805176614602,
+   "vr_new": 0.983695664967808,
+   "same": false,
+   "slices_with_truncated_lung": 273
+  },
+  "post30": {
+   "old": 0.0024049853693912486,
+   "new": 0.5670269385176557,
+   "vr_old": 0.03179243559291065,
+   "vr_new": 0.49845388182680345,
+   "same": false,
+   "slices_with_truncated_lung": 202
+  },
+  "ant10": {
+   "old": 0.5657599857284162,
+   "new": 0.9703687623033658,
+   "vr_old": 0.424589803110031,
+   "vr_new": 1.0016348878950223,
+   "same": false,
+   "slices_with_truncated_lung": 119
+  },
+  "post0": {
+   "old": 0.9744227944634575,
+   "new": 0.9744227944634575,
+   "vr_old": 1.0099371641886215,
+   "vr_new": 1.0099371641886215,
+   "same": true,
+   "slices_with_truncated_lung": 18
+  }
+ },
+ "test/scans/case_029_exp.nii.gz": {
+  "post30": {
+   "old": 0.03067631949777443,
+   "new": 0.6397826151576932,
+   "vr_old": 0.023989775600698728,
+   "vr_new": 0.4896794033934745,
+   "same": false,
+   "slices_with_truncated_lung": 176
+  },
+  "ant30": {
+   "old": 0.2220357296911769,
+   "new": 0.963542017161448,
+   "vr_old": 0.1356243346339547,
+   "vr_new": 0.9819650942000694,
+   "same": false,
+   "slices_with_truncated_lung": 187
+  },
+  "ant10": {
+   "old": 0.5464301971617135,
+   "new": 0.971012663946621,
+   "vr_old": 0.39636591764099355,
+   "vr_new": 0.9935515328696869,
+   "same": false,
+   "slices_with_truncated_lung": 122
+  },
+  "post10": {
+   "old": 0.20468446545148233,
+   "new": 0.9661421941035478,
+   "vr_old": 0.12139757882871063,
+   "vr_new": 0.982799481927281,
+   "same": false,
+   "slices_with_truncated_lung": 252
+  },
+  "ant20": {
+   "old": 0.2616719942580052,
+   "new": 0.9667471696937807,
+   "vr_old": 0.16134217444464835,
+   "vr_new": 0.9875497754714436,
+   "same": false,
+   "slices_with_truncated_lung": 170
+  },
+  "post20": {
+   "old": 0.02484835161649567,
+   "new": 0.9542993868887752,
+   "vr_old": 0.01934397204598426,
+   "vr_new": 0.9662086873654103,
+   "same": false,
+   "slices_with_truncated_lung": 328
+  },
+  "post0": {
+   "old": 0.9753923465316714,
+   "new": 0.9753923465316714,
+   "vr_old": 1.0023523477203178,
+   "vr_new": 1.0023523477203178,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "test/scans/case_029_insp.nii.gz": {
+  "post20": {
+   "old": 0.0296293324775353,
+   "new": 0.951891894652442,
+   "vr_old": 0.023228703601085293,
+   "vr_new": 1.0093608514865302,
+   "same": false,
+   "slices_with_truncated_lung": 250
+  },
+  "ant20": {
+   "old": 0.35188714801055293,
+   "new": 0.967765712430209,
+   "vr_old": 0.23114495315889802,
+   "vr_new": 1.0093151909486306,
+   "same": false,
+   "slices_with_truncated_lung": 168
+  },
+  "ant30": {
+   "old": 0.2553149962307531,
+   "new": 0.9648827221500412,
+   "vr_old": 0.1612520221742584,
+   "vr_new": 1.0061247447589818,
+   "same": false,
+   "slices_with_truncated_lung": 189
+  },
+  "post10": {
+   "old": 0.2651520747539288,
+   "new": 0.9621717071229606,
+   "vr_old": 0.16676766615762922,
+   "vr_new": 1.021469349572256,
+   "same": false,
+   "slices_with_truncated_lung": 203
+  },
+  "post30": {
+   "old": 0.021678255632679045,
+   "new": 0.9418423927658478,
+   "vr_old": 0.020003803337428593,
+   "vr_new": 1.0051732895615904,
+   "same": false,
+   "slices_with_truncated_lung": 282
+  },
+  "ant10": {
+   "old": 0.620514757653168,
+   "new": 0.9664757410189686,
+   "vr_old": 0.4845458336660722,
+   "vr_new": 1.0298196111835742,
+   "same": false,
+   "slices_with_truncated_lung": 97
+  },
+  "post0": {
+   "old": 0.9696843889516363,
+   "new": 0.9696843889516363,
+   "vr_old": 1.0374676007005255,
+   "vr_new": 1.0374676007005255,
+   "same": true,
+   "slices_with_truncated_lung": 6
+  }
+ },
+ "test/scans/case_030_exp.nii.gz": {
+  "post30": {
+   "old": 0.02884166176686303,
+   "new": 0.952452064527912,
+   "vr_old": 0.0226074658209403,
+   "vr_new": 0.9532182392521574,
+   "same": false,
+   "slices_with_truncated_lung": 395
+  },
+  "ant10": {
+   "old": 0.6320429390520506,
+   "new": 0.9571025235663652,
+   "vr_old": 0.4860014266637856,
+   "vr_new": 0.9792862522229465,
+   "same": false,
+   "slices_with_truncated_lung": 103
+  },
+  "ant20": {
+   "old": 0.2579592732642249,
+   "new": 0.9526471321598604,
+   "vr_old": 0.15646066200331724,
+   "vr_new": 0.9743679238479844,
+   "same": false,
+   "slices_with_truncated_lung": 177
+  },
+  "post10": {
+   "old": 0.43603149953596076,
+   "new": 0.9568421266691439,
+   "vr_old": 0.2943860419582979,
+   "vr_new": 0.9796009112617682,
+   "same": false,
+   "slices_with_truncated_lung": 187
+  },
+  "post0": {
+   "old": 0.9528181332198639,
+   "new": 0.9609152914507628,
+   "vr_old": 0.9699848266202623,
+   "vr_new": 0.9854535390405048,
+   "same": false,
+   "slices_with_truncated_lung": 17
+  },
+  "ant30": {
+   "old": 0.13711309590899246,
+   "new": 0.9484911270031887,
+   "vr_old": 0.08164228059425548,
+   "vr_new": 0.966814304705406,
+   "same": false,
+   "slices_with_truncated_lung": 210
+  },
+  "post20": {
+   "old": 0.09491663474917701,
+   "new": 0.9551389705920631,
+   "vr_old": 0.057442872933161894,
+   "vr_new": 0.9695944352505225,
+   "same": false,
+   "slices_with_truncated_lung": 320
+  }
+ },
+ "test/scans/case_030_insp.nii.gz": {
+  "post30": {
+   "old": 8.626139939133114e-05,
+   "new": 0.9541684026912807,
+   "vr_old": 0.040668892659696754,
+   "vr_new": 0.9995522469757513,
+   "same": false,
+   "slices_with_truncated_lung": 327
+  },
+  "ant30": {
+   "old": 0.13982926438853693,
+   "new": 0.9657266710387393,
+   "vr_old": 0.09125632271413159,
+   "vr_new": 1.0083322046247472,
+   "same": false,
+   "slices_with_truncated_lung": 220
+  },
+  "post10": {
+   "old": 0.4004804134315066,
+   "new": 0.9680460330054333,
+   "vr_old": 0.293725698929617,
+   "vr_new": 1.018696002129082,
+   "same": false,
+   "slices_with_truncated_lung": 195
+  },
+  "ant10": {
+   "old": 0.6419994284159385,
+   "new": 0.9717418837170885,
+   "vr_old": 0.5118406028319415,
+   "vr_new": 1.0230358826642052,
+   "same": false,
+   "slices_with_truncated_lung": 150
+  },
+  "ant20": {
+   "old": 0.24877113519738836,
+   "new": 0.9676863345050665,
+   "vr_old": 0.15878100947124585,
+   "vr_new": 1.0166269036155482,
+   "same": false,
+   "slices_with_truncated_lung": 199
+  },
+  "post0": {
+   "old": 0.9748745967458811,
+   "new": 0.9748745967458811,
+   "vr_old": 1.0304723050614577,
+   "vr_new": 1.0304723050614577,
+   "same": true,
+   "slices_with_truncated_lung": 10
+  },
+  "post20": {
+   "old": 0.07885132790728498,
+   "new": 0.9625939543223516,
+   "vr_old": 0.07709885209648791,
+   "vr_new": 1.008212820438211,
+   "same": false,
+   "slices_with_truncated_lung": 254
+  }
+ },
+ "train/training/scans/case_001_exp.nii.gz": {
+  "ant20": {
+   "old": 0.2310208157152027,
+   "new": 0.97711511251025,
+   "vr_old": 0.1398892788933051,
+   "vr_new": 0.9954937283848655,
+   "same": false,
+   "slices_with_truncated_lung": 153
+  },
+  "ant10": {
+   "old": 0.44164819525364585,
+   "new": 0.9806337085651156,
+   "vr_old": 0.2948877904138919,
+   "vr_new": 1.000849620774567,
+   "same": false,
+   "slices_with_truncated_lung": 120
+  },
+  "post20": {
+   "old": 0.00017465748118558624,
+   "new": 0.6147567976937923,
+   "vr_old": 0.009135308314878883,
+   "vr_new": 0.45454946029616194,
+   "same": false,
+   "slices_with_truncated_lung": 108
+  },
+  "post0": {
+   "old": 0.9846464909992173,
+   "new": 0.9846464909992173,
+   "vr_old": 1.008895495791673,
+   "vr_new": 1.008895495791673,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post30": {
+   "old": 0.0,
+   "new": 0.610756395833029,
+   "vr_old": 0.011196611366043064,
+   "vr_new": 0.44955171196611365,
+   "same": false,
+   "slices_with_truncated_lung": 155
+  },
+  "ant30": {
+   "old": 0.13016858523645536,
+   "new": 0.9736473997632132,
+   "vr_old": 0.0783164669398511,
+   "vr_new": 0.991555307177637,
+   "same": false,
+   "slices_with_truncated_lung": 169
+  },
+  "post10": {
+   "old": 0.27704391895479813,
+   "new": 0.9757486845158344,
+   "vr_old": 0.1702510029678901,
+   "vr_new": 0.9925280756439129,
+   "same": false,
+   "slices_with_truncated_lung": 150
+  }
+ },
+ "train/training/scans/case_001_insp.nii.gz": {
+  "post30": {
+   "old": 0.00010914677239350686,
+   "new": 0.9573995514553707,
+   "vr_old": 0.02757843971100913,
+   "vr_new": 0.9866168814782276,
+   "same": false,
+   "slices_with_truncated_lung": 349
+  },
+  "ant30": {
+   "old": 0.1371380288666402,
+   "new": 0.970128018262126,
+   "vr_old": 0.08633621811788184,
+   "vr_new": 1.002176051250359,
+   "same": false,
+   "slices_with_truncated_lung": 276
+  },
+  "post10": {
+   "old": 0.27172439098781775,
+   "new": 0.9718821354195482,
+   "vr_old": 0.1857953461431295,
+   "vr_new": 1.009570973856541,
+   "same": false,
+   "slices_with_truncated_lung": 223
+  },
+  "post20": {
+   "old": 0.04767179708865814,
+   "new": 0.967128352506838,
+   "vr_old": 0.03575184752470168,
+   "vr_new": 0.9956127361244229,
+   "same": false,
+   "slices_with_truncated_lung": 280
+  },
+  "ant20": {
+   "old": 0.1894250010314808,
+   "new": 0.9733066781108722,
+   "vr_old": 0.11863453386621974,
+   "vr_new": 1.0063966561425928,
+   "same": false,
+   "slices_with_truncated_lung": 227
+  },
+  "ant10": {
+   "old": 0.36009801453398044,
+   "new": 0.9761045215770049,
+   "vr_old": 0.23659730565105555,
+   "vr_new": 1.0124067819959846,
+   "same": false,
+   "slices_with_truncated_lung": 203
+  },
+  "post0": {
+   "old": 0.979416989161121,
+   "new": 0.979416989161121,
+   "vr_old": 1.0223406689867987,
+   "vr_new": 1.0223406689867987,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_002_insp.nii.gz": {
+  "ant30": {
+   "old": 0.121766264687182,
+   "new": 0.9729412155586187,
+   "vr_old": 0.07548371556926399,
+   "vr_new": 0.9948641845983734,
+   "same": false,
+   "slices_with_truncated_lung": 281
+  },
+  "post30": {
+   "old": 0.0022292910943849617,
+   "new": 0.9581222793007406,
+   "vr_old": 0.02064412370757204,
+   "vr_new": 0.9862055731458256,
+   "same": false,
+   "slices_with_truncated_lung": 355
+  },
+  "post0": {
+   "old": 0.9820496127684976,
+   "new": 0.9820496127684976,
+   "vr_old": 1.021112430656103,
+   "vr_new": 1.021112430656103,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post20": {
+   "old": 0.06907165435767455,
+   "new": 0.9662529129396651,
+   "vr_old": 0.04659991096529476,
+   "vr_new": 0.9937408907129485,
+   "same": false,
+   "slices_with_truncated_lung": 287
+  },
+  "post10": {
+   "old": 0.29605006935097056,
+   "new": 0.9735870604438346,
+   "vr_old": 0.1875770853618955,
+   "vr_new": 1.0036318024450936,
+   "same": false,
+   "slices_with_truncated_lung": 232
+  },
+  "ant20": {
+   "old": 0.22251876499809137,
+   "new": 0.9744199837763802,
+   "vr_old": 0.13838280316253637,
+   "vr_new": 1.0019238132117854,
+   "same": false,
+   "slices_with_truncated_lung": 249
+  },
+  "ant10": {
+   "old": 0.367070061527212,
+   "new": 0.9770131138005322,
+   "vr_old": 0.24391946269049752,
+   "vr_new": 1.0071993722969605,
+   "same": false,
+   "slices_with_truncated_lung": 177
+  }
+ },
+ "train/training/scans/case_002_exp.nii.gz": {
+  "ant30": {
+   "old": 0.10711803190504633,
+   "new": 0.9632545474492801,
+   "vr_old": 0.05674494489026038,
+   "vr_new": 0.9598221206729811,
+   "same": false,
+   "slices_with_truncated_lung": 246
+  },
+  "post30": {
+   "old": 0.04494875227706692,
+   "new": 0.9503705298863286,
+   "vr_old": 0.023161564826852617,
+   "vr_new": 0.9428696371587283,
+   "same": false,
+   "slices_with_truncated_lung": 443
+  },
+  "post20": {
+   "old": 0.03583882109141147,
+   "new": 0.7043247706697494,
+   "vr_old": 0.018381039119150816,
+   "vr_new": 0.5618536926688759,
+   "same": false,
+   "slices_with_truncated_lung": 191
+  },
+  "post10": {
+   "old": 0.24326872262320665,
+   "new": 0.9669025334796129,
+   "vr_old": 0.14318742280965946,
+   "vr_new": 0.9639468906129247,
+   "same": false,
+   "slices_with_truncated_lung": 278
+  },
+  "ant20": {
+   "old": 0.29404247629210195,
+   "new": 0.9673739635327869,
+   "vr_old": 0.17279991522366067,
+   "vr_new": 0.9653173940358836,
+   "same": false,
+   "slices_with_truncated_lung": 235
+  },
+  "post0": {
+   "old": 0.974738097145577,
+   "new": 0.974738097145577,
+   "vr_old": 0.9780380605258374,
+   "vr_new": 0.9780380605258374,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.6122692796643535,
+   "new": 0.9707511328786561,
+   "vr_old": 0.45699383721675446,
+   "vr_new": 0.9705699209654104,
+   "same": false,
+   "slices_with_truncated_lung": 140
+  }
+ },
+ "train/training/scans/case_003_exp.nii.gz": {
+  "ant30": {
+   "old": 0.34231403304358665,
+   "new": 0.9430508877851471,
+   "vr_old": 0.2071736080161673,
+   "vr_new": 0.9162182401772657,
+   "same": false,
+   "slices_with_truncated_lung": 132
+  },
+  "ant10": {
+   "old": 0.8616781514455104,
+   "new": 0.944128091749191,
+   "vr_old": 0.7774485394863812,
+   "vr_new": 0.9204290641943584,
+   "same": false,
+   "slices_with_truncated_lung": 17
+  },
+  "ant20": {
+   "old": 0.6810551933744069,
+   "new": 0.9445185230100366,
+   "vr_old": 0.5320121088050177,
+   "vr_new": 0.9215573752640634,
+   "same": false,
+   "slices_with_truncated_lung": 62
+  },
+  "post30": {
+   "old": 0.0007974794197485213,
+   "new": 0.6951163267963183,
+   "vr_old": 0.011869681791142568,
+   "vr_new": 0.5627253368737769,
+   "same": false,
+   "slices_with_truncated_lung": 194
+  },
+  "post0": {
+   "old": 0.9424911886693551,
+   "new": 0.9424911886693551,
+   "vr_old": 0.917312494572504,
+   "vr_new": 0.917312494572504,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post20": {
+   "old": 0.0025253767566947084,
+   "new": 0.684096612866185,
+   "vr_old": 0.010209737989986506,
+   "vr_new": 0.5425751935989072,
+   "same": false,
+   "slices_with_truncated_lung": 137
+  },
+  "post10": {
+   "old": 0.16959262875885725,
+   "new": 0.9402293945601307,
+   "vr_old": 0.09293759646223058,
+   "vr_new": 0.913555611502129,
+   "same": false,
+   "slices_with_truncated_lung": 167
+  }
+ },
+ "train/training/scans/case_003_insp.nii.gz": {
+  "post20": {
+   "old": 0.00015157135620465323,
+   "new": 0.9522800891288539,
+   "vr_old": 0.02437679015775861,
+   "vr_new": 0.9763004564008483,
+   "same": false,
+   "slices_with_truncated_lung": 383
+  },
+  "ant10": {
+   "old": 0.7366905352122219,
+   "new": 0.9731954388404663,
+   "vr_old": 0.6187201844048598,
+   "vr_new": 1.005291502103555,
+   "same": false,
+   "slices_with_truncated_lung": 73
+  },
+  "post30": {
+   "old": 0.00014793680984836476,
+   "new": 0.5424948455365709,
+   "vr_old": 0.032482250546189494,
+   "vr_new": 0.43997779784033536,
+   "same": false,
+   "slices_with_truncated_lung": 261
+  },
+  "ant30": {
+   "old": 0.2371495619916534,
+   "new": 0.9695104983414177,
+   "vr_old": 0.1489128106737316,
+   "vr_new": 0.9953447310779022,
+   "same": false,
+   "slices_with_truncated_lung": 197
+  },
+  "post0": {
+   "old": 0.974413334428114,
+   "new": 0.974413334428114,
+   "vr_old": 1.009122627580689,
+   "vr_new": 1.009122627580689,
+   "same": true,
+   "slices_with_truncated_lung": 35
+  },
+  "post10": {
+   "old": 0.2119653957650138,
+   "new": 0.9640745309355321,
+   "vr_old": 0.13265124969190756,
+   "vr_new": 0.9911390026939776,
+   "same": false,
+   "slices_with_truncated_lung": 273
+  },
+  "ant20": {
+   "old": 0.39287128926664916,
+   "new": 0.9715400883740112,
+   "vr_old": 0.26438131998266323,
+   "vr_new": 1.0005588374815284,
+   "same": false,
+   "slices_with_truncated_lung": 159
+  }
+ },
+ "train/training/scans/case_004_exp.nii.gz": {
+  "post20": {
+   "old": 0.014322019644391809,
+   "new": 0.9593218417073429,
+   "vr_old": 0.010385141867416589,
+   "vr_new": 0.9914388345175018,
+   "same": false,
+   "slices_with_truncated_lung": 201
+  },
+  "ant30": {
+   "old": 0.07542243504103908,
+   "new": 0.9653594723150698,
+   "vr_old": 0.040203151197169315,
+   "vr_new": 0.9767481528103199,
+   "same": false,
+   "slices_with_truncated_lung": 202
+  },
+  "post10": {
+   "old": 0.33542527883686557,
+   "new": 0.9673850748741698,
+   "vr_old": 0.2092557317002776,
+   "vr_new": 1.0015774310857826,
+   "same": false,
+   "slices_with_truncated_lung": 145
+  },
+  "ant20": {
+   "old": 0.08729616818651453,
+   "new": 0.9658703861911822,
+   "vr_old": 0.050757174364281524,
+   "vr_new": 0.9876319730195049,
+   "same": false,
+   "slices_with_truncated_lung": 198
+  },
+  "post30": {
+   "old": 0.016841694573593004,
+   "new": 0.9592267653464531,
+   "vr_old": 0.012234554594745806,
+   "vr_new": 0.9814205357314267,
+   "same": false,
+   "slices_with_truncated_lung": 225
+  },
+  "post0": {
+   "old": 0.9742973809651766,
+   "new": 0.9742973809651766,
+   "vr_old": 1.0148446733548737,
+   "vr_new": 1.0148446733548737,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.2962077048225986,
+   "new": 0.965818837753823,
+   "vr_old": 0.18108453755525664,
+   "vr_new": 0.9989296201167259,
+   "same": false,
+   "slices_with_truncated_lung": 149
+  }
+ },
+ "train/training/scans/case_004_insp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.9556266198219819,
+   "vr_old": 0.018638378368353702,
+   "vr_new": 0.9988378059259534,
+   "same": false,
+   "slices_with_truncated_lung": 239
+  },
+  "ant30": {
+   "old": 0.07640043521208793,
+   "new": 0.9655349947376992,
+   "vr_old": 0.04546862265688672,
+   "vr_new": 0.9945616486203284,
+   "same": false,
+   "slices_with_truncated_lung": 207
+  },
+  "post10": {
+   "old": 0.3094287947761459,
+   "new": 0.9665332092234097,
+   "vr_old": 0.20636716594027749,
+   "vr_new": 1.0190843689930154,
+   "same": false,
+   "slices_with_truncated_lung": 153
+  },
+  "post20": {
+   "old": 0.07390366584926529,
+   "new": 0.959662528554434,
+   "vr_old": 0.043615784380638456,
+   "vr_new": 1.0111214903300276,
+   "same": false,
+   "slices_with_truncated_lung": 203
+  },
+  "ant20": {
+   "old": 0.1465463008051604,
+   "new": 0.9660134183543547,
+   "vr_old": 0.08565228770710008,
+   "vr_new": 1.0064607822384797,
+   "same": false,
+   "slices_with_truncated_lung": 194
+  },
+  "post0": {
+   "old": 0.9732766327262687,
+   "new": 0.9732766327262687,
+   "vr_old": 1.0310355383988827,
+   "vr_new": 1.0310355383988827,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.30721314580213566,
+   "new": 0.9664089522839838,
+   "vr_old": 0.1940722143432098,
+   "vr_new": 1.0140768139829046,
+   "same": false,
+   "slices_with_truncated_lung": 186
+  }
+ },
+ "train/training/scans/case_005_exp.nii.gz": {
+  "post30": {
+   "old": 2.2483808847153943e-06,
+   "new": 0.6241566660696161,
+   "vr_old": 0.008489401286334762,
+   "vr_new": 0.4811352306752181,
+   "same": false,
+   "slices_with_truncated_lung": 191
+  },
+  "ant20": {
+   "old": 0.19978851301788114,
+   "new": 0.9710051527699091,
+   "vr_old": 0.11591099030320277,
+   "vr_new": 0.9731134258691382,
+   "same": false,
+   "slices_with_truncated_lung": 204
+  },
+  "ant30": {
+   "old": 0.10692764176122511,
+   "new": 0.9674531032832724,
+   "vr_old": 0.05712402524398085,
+   "vr_new": 0.9666921692654173,
+   "same": false,
+   "slices_with_truncated_lung": 241
+  },
+  "ant10": {
+   "old": 0.4183038567056325,
+   "new": 0.9730289469317212,
+   "vr_old": 0.27544047388333237,
+   "vr_new": 0.9802683939641615,
+   "same": false,
+   "slices_with_truncated_lung": 141
+  },
+  "post20": {
+   "old": 1.7917422184635451e-06,
+   "new": 0.6414337171923079,
+   "vr_old": 0.0067535878435418814,
+   "vr_new": 0.49459117704357364,
+   "same": false,
+   "slices_with_truncated_lung": 146
+  },
+  "post10": {
+   "old": 0.04642855240297134,
+   "new": 0.9683425276324713,
+   "vr_old": 0.027488437012507184,
+   "vr_new": 0.9716623724943603,
+   "same": false,
+   "slices_with_truncated_lung": 240
+  },
+  "post0": {
+   "old": 0.9779577772731453,
+   "new": 0.9779577772731453,
+   "vr_old": 0.9904184861581679,
+   "vr_new": 0.9904184861581679,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_005_insp.nii.gz": {
+  "post20": {
+   "old": 0.012295170360101533,
+   "new": 0.9665025721455934,
+   "vr_old": 0.013586929892074969,
+   "vr_new": 0.9879086575971547,
+   "same": false,
+   "slices_with_truncated_lung": 330
+  },
+  "ant30": {
+   "old": 0.1461778408531224,
+   "new": 0.9698937973435727,
+   "vr_old": 0.08222918704984274,
+   "vr_new": 1.001842283768556,
+   "same": false,
+   "slices_with_truncated_lung": 229
+  },
+  "ant10": {
+   "old": 0.35403145115119344,
+   "new": 0.9753097076610794,
+   "vr_old": 0.22901989718985155,
+   "vr_new": 1.0112016634805647,
+   "same": false,
+   "slices_with_truncated_lung": 131
+  },
+  "ant20": {
+   "old": 0.21002515327877683,
+   "new": 0.9729989795672173,
+   "vr_old": 0.12890877231907927,
+   "vr_new": 1.0042810532813349,
+   "same": false,
+   "slices_with_truncated_lung": 193
+  },
+  "post30": {
+   "old": 0.0,
+   "new": 0.9596141280128931,
+   "vr_old": 0.010181547624488363,
+   "vr_new": 0.9793508086556408,
+   "same": false,
+   "slices_with_truncated_lung": 378
+  },
+  "post10": {
+   "old": 0.17200899962900465,
+   "new": 0.9734695759766725,
+   "vr_old": 0.10534868969768563,
+   "vr_new": 1.0008512450864904,
+   "same": false,
+   "slices_with_truncated_lung": 273
+  },
+  "post0": {
+   "old": 0.9806372005201173,
+   "new": 0.9806372005201173,
+   "vr_old": 1.0208955834015716,
+   "vr_new": 1.0208955834015716,
+   "same": true,
+   "slices_with_truncated_lung": 44
+  }
+ },
+ "train/training/scans/case_006_exp.nii.gz": {
+  "post30": {
+   "old": 0.0062107282304043904,
+   "new": 0.5511714975340196,
+   "vr_old": 0.006519727726685203,
+   "vr_new": 0.3893389839965036,
+   "same": false,
+   "slices_with_truncated_lung": 225
+  },
+  "post20": {
+   "old": 0.004907588054613114,
+   "new": 0.6926595510373942,
+   "vr_old": 0.005144715178698366,
+   "vr_new": 0.5450297868827649,
+   "same": false,
+   "slices_with_truncated_lung": 157
+  },
+  "ant30": {
+   "old": 0.07395842648418534,
+   "new": 0.9727408806979236,
+   "vr_old": 0.041152347737252966,
+   "vr_new": 0.9692677089285852,
+   "same": false,
+   "slices_with_truncated_lung": 237
+  },
+  "post10": {
+   "old": 0.040855340082594865,
+   "new": 0.9724880250012288,
+   "vr_old": 0.02329336189104909,
+   "vr_new": 0.967702533847289,
+   "same": false,
+   "slices_with_truncated_lung": 239
+  },
+  "post0": {
+   "old": 0.9771059971684072,
+   "new": 0.98186511044462,
+   "vr_old": 0.9758116154155936,
+   "vr_new": 0.9852145566645821,
+   "same": false,
+   "slices_with_truncated_lung": 10
+  },
+  "ant10": {
+   "old": 0.68915247929124,
+   "new": 0.979935345313414,
+   "vr_old": 0.5378825275207826,
+   "vr_new": 0.9815637255644221,
+   "same": false,
+   "slices_with_truncated_lung": 121
+  },
+  "ant20": {
+   "old": 0.25931474405013183,
+   "new": 0.9767395564254038,
+   "vr_old": 0.15251292161099947,
+   "vr_new": 0.975826477613072,
+   "same": false,
+   "slices_with_truncated_lung": 207
+  }
+ },
+ "train/training/scans/case_006_insp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.9559223868878031,
+   "vr_old": 0.01954407300114868,
+   "vr_new": 0.9875096230208726,
+   "same": false,
+   "slices_with_truncated_lung": 304
+  },
+  "ant10": {
+   "old": 0.5434070749048201,
+   "new": 0.9782285596904428,
+   "vr_old": 0.4027045500752754,
+   "vr_new": 1.0129003408908064,
+   "same": false,
+   "slices_with_truncated_lung": 141
+  },
+  "post10": {
+   "old": 0.19177925037086174,
+   "new": 0.9745260478714572,
+   "vr_old": 0.11384573730845896,
+   "vr_new": 1.0077157282054559,
+   "same": false,
+   "slices_with_truncated_lung": 166
+  },
+  "ant20": {
+   "old": 0.2630080874336881,
+   "new": 0.9758167963848096,
+   "vr_old": 0.16650803564242905,
+   "vr_new": 1.0050781881343993,
+   "same": false,
+   "slices_with_truncated_lung": 225
+  },
+  "post20": {
+   "old": 0.01622438195582032,
+   "new": 0.9648555513510185,
+   "vr_old": 0.025266701276618966,
+   "vr_new": 0.9943252603106423,
+   "same": false,
+   "slices_with_truncated_lung": 265
+  },
+  "post0": {
+   "old": 0.9819197214441336,
+   "new": 0.9819197214441336,
+   "vr_old": 1.022235064441344,
+   "vr_new": 1.022235064441344,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant30": {
+   "old": 0.18483432839932779,
+   "new": 0.9750830716341162,
+   "vr_old": 0.1105192959503963,
+   "vr_new": 0.9959957779751034,
+   "same": false,
+   "slices_with_truncated_lung": 254
+  }
+ },
+ "train/training/scans/case_007_exp.nii.gz": {
+  "post20": {
+   "old": 8.277660319310746e-05,
+   "new": 0.9162548227266732,
+   "vr_old": 0.008388835753412746,
+   "vr_new": 0.9315824710894705,
+   "same": false,
+   "slices_with_truncated_lung": 163
+  },
+  "post30": {
+   "old": 9.862662425721824e-05,
+   "new": 0.9189117096475432,
+   "vr_old": 0.01001120657452372,
+   "vr_new": 0.9528089071514548,
+   "same": false,
+   "slices_with_truncated_lung": 203
+  },
+  "post10": {
+   "old": 0.14164202762039457,
+   "new": 0.9176834731874373,
+   "vr_old": 0.08981151970475813,
+   "vr_new": 0.9252614766744974,
+   "same": false,
+   "slices_with_truncated_lung": 145
+  },
+  "ant30": {
+   "old": 9.205736708258696e-05,
+   "new": 0.6380624023401364,
+   "vr_old": 0.009338159855978629,
+   "vr_new": 0.4909531736967421,
+   "same": false,
+   "slices_with_truncated_lung": 106
+  },
+  "ant10": {
+   "old": 0.08217163717769105,
+   "new": 0.9251889583240751,
+   "vr_old": 0.051481148425618725,
+   "vr_new": 0.9214067083034929,
+   "same": false,
+   "slices_with_truncated_lung": 150
+  },
+  "ant20": {
+   "old": 8.0789855487146e-05,
+   "new": 0.9281947767961264,
+   "vr_old": 0.00818584446216762,
+   "vr_new": 0.917132748468548,
+   "same": false,
+   "slices_with_truncated_lung": 188
+  },
+  "post0": {
+   "old": 0.9232550982518618,
+   "new": 0.9232550982518618,
+   "vr_old": 0.9332591501908905,
+   "vr_new": 0.9332591501908905,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_008_exp.nii.gz": {
+  "post30": {
+   "old": 0.00017346344957249653,
+   "new": 0.9439343680722273,
+   "vr_old": 0.008157232633443525,
+   "vr_new": 0.9638467049518802,
+   "same": false,
+   "slices_with_truncated_lung": 197
+  },
+  "post20": {
+   "old": 0.0001437402844898437,
+   "new": 0.9468404055603282,
+   "vr_old": 0.006750046389063618,
+   "vr_new": 0.9575402942992217,
+   "same": false,
+   "slices_with_truncated_lung": 152
+  },
+  "ant20": {
+   "old": 0.25400602495509794,
+   "new": 0.9577550143691761,
+   "vr_old": 0.1568024765460274,
+   "vr_new": 0.9627451756382097,
+   "same": false,
+   "slices_with_truncated_lung": 176
+  },
+  "ant30": {
+   "old": 0.11683615071317958,
+   "new": 0.9567341211549846,
+   "vr_old": 0.072266157955726,
+   "vr_new": 0.9534120791112406,
+   "same": false,
+   "slices_with_truncated_lung": 219
+  },
+  "ant10": {
+   "old": 0.4497536506607434,
+   "new": 0.9561493477282951,
+   "vr_old": 0.3052750991478196,
+   "vr_new": 0.9684093137726163,
+   "same": false,
+   "slices_with_truncated_lung": 127
+  },
+  "post10": {
+   "old": 0.19946355885626285,
+   "new": 0.9547752154609694,
+   "vr_old": 0.12056463595839524,
+   "vr_new": 0.9662786288876364,
+   "same": false,
+   "slices_with_truncated_lung": 119
+  },
+  "post0": {
+   "old": 0.9626799791174623,
+   "new": 0.9626799791174623,
+   "vr_old": 0.9807612915518789,
+   "vr_new": 0.9807612915518789,
+   "same": true,
+   "slices_with_truncated_lung": 36
+  }
+ },
+ "train/training/scans/case_007_insp.nii.gz": {
+  "post20": {
+   "old": 0.03908193300793621,
+   "new": 0.9400340724819588,
+   "vr_old": 0.07850299492634644,
+   "vr_new": 1.0572986109939073,
+   "same": false,
+   "slices_with_truncated_lung": 243
+  },
+  "post30": {
+   "old": 0.0002541201224041541,
+   "new": 0.9278446053705641,
+   "vr_old": 0.06739935147151853,
+   "vr_new": 1.0611540165043765,
+   "same": false,
+   "slices_with_truncated_lung": 265
+  },
+  "ant30": {
+   "old": 0.05203582242786436,
+   "new": 0.9725543685250774,
+   "vr_old": 0.02705124106195825,
+   "vr_new": 0.9992634937824448,
+   "same": false,
+   "slices_with_truncated_lung": 267
+  },
+  "post10": {
+   "old": 0.24399540763282265,
+   "new": 0.9497133826754656,
+   "vr_old": 0.2040775473791858,
+   "vr_new": 1.0615954800293015,
+   "same": false,
+   "slices_with_truncated_lung": 192
+  },
+  "post0": {
+   "old": 0.9574356648890697,
+   "new": 0.9574356648890697,
+   "vr_old": 1.0768309833456378,
+   "vr_new": 1.0768309833456378,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant20": {
+   "old": 0.14689433460017878,
+   "new": 0.9712410490340332,
+   "vr_old": 0.0915573148679747,
+   "vr_new": 1.0109680476986422,
+   "same": false,
+   "slices_with_truncated_lung": 230
+  },
+  "ant10": {
+   "old": 0.22594370866174174,
+   "new": 0.9684003468465578,
+   "vr_old": 0.15151504092781887,
+   "vr_new": 1.0251982526759094,
+   "same": false,
+   "slices_with_truncated_lung": 182
+  }
+ },
+ "train/training/scans/case_008_insp.nii.gz": {
+  "ant30": {
+   "old": 0.16493745448591163,
+   "new": 0.9650730216288308,
+   "vr_old": 0.09949467145116374,
+   "vr_new": 0.9964030992473608,
+   "same": false,
+   "slices_with_truncated_lung": 269
+  },
+  "post10": {
+   "old": 0.24957715370161393,
+   "new": 0.9586514517356209,
+   "vr_old": 0.17573164726506332,
+   "vr_new": 1.0337796686954637,
+   "same": false,
+   "slices_with_truncated_lung": 177
+  },
+  "post30": {
+   "old": 0.0033244264183003715,
+   "new": 0.9383309045103948,
+   "vr_old": 0.031447787115498935,
+   "vr_new": 1.0264940030072383,
+   "same": false,
+   "slices_with_truncated_lung": 285
+  },
+  "post20": {
+   "old": 0.040703226275324376,
+   "new": 0.9489524673228954,
+   "vr_old": 0.04766778367514973,
+   "vr_new": 1.0266762874002329,
+   "same": false,
+   "slices_with_truncated_lung": 253
+  },
+  "ant20": {
+   "old": 0.2351878247958426,
+   "new": 0.9647674359538766,
+   "vr_old": 0.1452494254622871,
+   "vr_new": 1.0085311304640598,
+   "same": false,
+   "slices_with_truncated_lung": 305
+  },
+  "ant10": {
+   "old": 0.3652664749758618,
+   "new": 0.9612028112953694,
+   "vr_old": 0.2562099651103532,
+   "vr_new": 1.0308636167627112,
+   "same": false,
+   "slices_with_truncated_lung": 168
+  },
+  "post0": {
+   "old": 0.9669175429920408,
+   "new": 0.9669175429920408,
+   "vr_old": 1.0467995969463877,
+   "vr_new": 1.0467995969463877,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_009_exp.nii.gz": {
+  "ant30": {
+   "old": 0.17808867641916445,
+   "new": 0.9644928974692724,
+   "vr_old": 0.11582625221635127,
+   "vr_new": 0.9923299204767854,
+   "same": false,
+   "slices_with_truncated_lung": 256
+  },
+  "post30": {
+   "old": 0.01767882398319976,
+   "new": 0.9514079346164543,
+   "vr_old": 0.027385553285045522,
+   "vr_new": 0.971811873677806,
+   "same": false,
+   "slices_with_truncated_lung": 415
+  },
+  "post10": {
+   "old": 0.45679286533437924,
+   "new": 0.9690822427583959,
+   "vr_old": 0.31750336572965054,
+   "vr_new": 0.9934765835767361,
+   "same": false,
+   "slices_with_truncated_lung": 198
+  },
+  "post20": {
+   "old": 0.174094249259679,
+   "new": 0.9613324723985827,
+   "vr_old": 0.11343098340690871,
+   "vr_new": 0.9838787659272575,
+   "same": false,
+   "slices_with_truncated_lung": 302
+  },
+  "ant20": {
+   "old": 0.34277147347966747,
+   "new": 0.9683045212123943,
+   "vr_old": 0.22769454288592517,
+   "vr_new": 0.9951180160619038,
+   "same": false,
+   "slices_with_truncated_lung": 201
+  },
+  "ant10": {
+   "old": 0.5009412655806406,
+   "new": 0.9712734615860545,
+   "vr_old": 0.3590120811258987,
+   "vr_new": 0.9976880636612746,
+   "same": false,
+   "slices_with_truncated_lung": 151
+  },
+  "post0": {
+   "old": 0.8270078781527814,
+   "new": 0.9739058836371496,
+   "vr_old": 0.7486175655263813,
+   "vr_new": 1.0014113708309944,
+   "same": false,
+   "slices_with_truncated_lung": 77
+  }
+ },
+ "train/training/scans/case_010_exp.nii.gz": {
+  "ant20": {
+   "old": 0.10245712385079649,
+   "new": 0.9618405725183157,
+   "vr_old": 0.06389462437258007,
+   "vr_new": 0.9627395876635758,
+   "same": false,
+   "slices_with_truncated_lung": 164
+  },
+  "ant10": {
+   "old": 0.3454200194205971,
+   "new": 0.9655838735401032,
+   "vr_old": 0.22194062504990497,
+   "vr_new": 0.9685830179338539,
+   "same": false,
+   "slices_with_truncated_lung": 119
+  },
+  "ant30": {
+   "old": 0.09116611476336807,
+   "new": 0.9578078655681059,
+   "vr_old": 0.04943863254604123,
+   "vr_new": 0.9565712790684447,
+   "same": false,
+   "slices_with_truncated_lung": 168
+  },
+  "post10": {
+   "old": 0.05382247127727907,
+   "new": 0.9581748858171868,
+   "vr_old": 0.03620533350382709,
+   "vr_new": 0.9554716201661331,
+   "same": false,
+   "slices_with_truncated_lung": 181
+  },
+  "post30": {
+   "old": 0.00043517511168722945,
+   "new": 0.6725212671223509,
+   "vr_old": 0.010152735299344351,
+   "vr_new": 0.5387122721363301,
+   "same": false,
+   "slices_with_truncated_lung": 119
+  },
+  "post20": {
+   "old": 0.004312221494474374,
+   "new": 0.677965933134266,
+   "vr_old": 0.011223136161162934,
+   "vr_new": 0.5398418462374833,
+   "same": false,
+   "slices_with_truncated_lung": 98
+  },
+  "post0": {
+   "old": 0.9725227333563967,
+   "new": 0.9725227333563967,
+   "vr_old": 0.9816513476875735,
+   "vr_new": 0.9816513476875735,
+   "same": true,
+   "slices_with_truncated_lung": 14
+  }
+ },
+ "train/training/scans/case_009_insp.nii.gz": {
+  "ant30": {
+   "old": 0.11529462719903524,
+   "new": 0.9650087946095247,
+   "vr_old": 0.08187616283966404,
+   "vr_new": 1.0119488235699465,
+   "same": false,
+   "slices_with_truncated_lung": 296
+  },
+  "ant20": {
+   "old": 0.24345442731407643,
+   "new": 0.9666163061736334,
+   "vr_old": 0.16512110955263037,
+   "vr_new": 1.0207848411060838,
+   "same": false,
+   "slices_with_truncated_lung": 260
+  },
+  "post30": {
+   "old": 0.01646154335108218,
+   "new": 0.9319236451251747,
+   "vr_old": 0.087957582678188,
+   "vr_new": 1.0556858068618638,
+   "same": false,
+   "slices_with_truncated_lung": 326
+  },
+  "post20": {
+   "old": 0.1190408182184906,
+   "new": 0.9429445903694149,
+   "vr_old": 0.13848499521840923,
+   "vr_new": 1.0539053936771752,
+   "same": false,
+   "slices_with_truncated_lung": 284
+  },
+  "post10": {
+   "old": 0.3779948633548358,
+   "new": 0.9505291164809986,
+   "vr_old": 0.3172281087984942,
+   "vr_new": 1.0581352282988294,
+   "same": false,
+   "slices_with_truncated_lung": 213
+  },
+  "post0": {
+   "old": 0.9567122489335423,
+   "new": 0.9567122489335423,
+   "vr_old": 1.0699558527094348,
+   "vr_new": 1.0699558527094348,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.4089476127942035,
+   "new": 0.96550506838203,
+   "vr_old": 0.28857242267412525,
+   "vr_new": 1.0330417176480557,
+   "same": false,
+   "slices_with_truncated_lung": 209
+  }
+ },
+ "train/training/scans/case_010_insp.nii.gz": {
+  "post10": {
+   "old": 0.2431522010146395,
+   "new": 0.962672474902714,
+   "vr_old": 0.1549798636813099,
+   "vr_new": 0.9980693817760806,
+   "same": false,
+   "slices_with_truncated_lung": 188
+  },
+  "post30": {
+   "old": 0.01158677115718692,
+   "new": 0.9425326713462306,
+   "vr_old": 0.024461909103837113,
+   "vr_new": 0.9788737107149729,
+   "same": false,
+   "slices_with_truncated_lung": 270
+  },
+  "ant20": {
+   "old": 0.219301914576354,
+   "new": 0.968066873662334,
+   "vr_old": 0.13968938074390633,
+   "vr_new": 1.0016873256871501,
+   "same": false,
+   "slices_with_truncated_lung": 154
+  },
+  "ant30": {
+   "old": 0.14612044553520862,
+   "new": 0.9654182631540635,
+   "vr_old": 0.09481417301742939,
+   "vr_new": 0.9989053925126864,
+   "same": false,
+   "slices_with_truncated_lung": 164
+  },
+  "ant10": {
+   "old": 0.43627320831735394,
+   "new": 0.9708691772794419,
+   "vr_old": 0.29975460331796766,
+   "vr_new": 1.0101950392379069,
+   "same": false,
+   "slices_with_truncated_lung": 117
+  },
+  "post20": {
+   "old": 0.02181082917612742,
+   "new": 0.9542367448122583,
+   "vr_old": 0.026069655125501665,
+   "vr_new": 0.9893629685055438,
+   "same": false,
+   "slices_with_truncated_lung": 255
+  },
+  "post0": {
+   "old": 0.9759416958901862,
+   "new": 0.9759416958901862,
+   "vr_old": 1.0218252723803471,
+   "vr_new": 1.0218252723803471,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_011_exp.nii.gz": {
+  "post30": {
+   "old": 0.026656293949513184,
+   "new": 0.9598686212250056,
+   "vr_old": 0.014150777534569302,
+   "vr_new": 0.9718632699526183,
+   "same": false,
+   "slices_with_truncated_lung": 327
+  },
+  "ant30": {
+   "old": 0.035496781949596094,
+   "new": 0.962527529667797,
+   "vr_old": 0.019134895535025027,
+   "vr_new": 0.984606419802276,
+   "same": false,
+   "slices_with_truncated_lung": 222
+  },
+  "post10": {
+   "old": 0.2807375805652658,
+   "new": 0.9691115213892693,
+   "vr_old": 0.17067057888624,
+   "vr_new": 0.9946223502064324,
+   "same": false,
+   "slices_with_truncated_lung": 215
+  },
+  "ant10": {
+   "old": 0.438035817272543,
+   "new": 0.971799685982667,
+   "vr_old": 0.29255264784468704,
+   "vr_new": 0.9998710267728952,
+   "same": false,
+   "slices_with_truncated_lung": 178
+  },
+  "ant20": {
+   "old": 0.12834628820566887,
+   "new": 0.9666549954446956,
+   "vr_old": 0.07168135994700227,
+   "vr_new": 0.99241057072719,
+   "same": false,
+   "slices_with_truncated_lung": 205
+  },
+  "post0": {
+   "old": 0.9770018635878822,
+   "new": 0.9770018635878822,
+   "vr_old": 1.010947160116047,
+   "vr_new": 1.010947160116047,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post20": {
+   "old": 0.022512914133025867,
+   "new": 0.962024052770547,
+   "vr_old": 0.011924990531679749,
+   "vr_new": 0.9849858831743551,
+   "same": false,
+   "slices_with_truncated_lung": 289
+  }
+ },
+ "train/training/scans/case_011_insp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.9589831057964174,
+   "vr_old": 0.02769843587668944,
+   "vr_new": 1.0024886173762753,
+   "same": false,
+   "slices_with_truncated_lung": 301
+  },
+  "ant30": {
+   "old": 0.15190098064467494,
+   "new": 0.9711695927725862,
+   "vr_old": 0.09276199040973168,
+   "vr_new": 1.0032170647737844,
+   "same": false,
+   "slices_with_truncated_lung": 234
+  },
+  "post20": {
+   "old": 0.09614775158817981,
+   "new": 0.9659134446780173,
+   "vr_old": 0.0780668508413434,
+   "vr_new": 1.0112290561102177,
+   "same": false,
+   "slices_with_truncated_lung": 246
+  },
+  "post10": {
+   "old": 0.3069402668894251,
+   "new": 0.9717617828662054,
+   "vr_old": 0.2142091479516968,
+   "vr_new": 1.0170851858581305,
+   "same": false,
+   "slices_with_truncated_lung": 206
+  },
+  "ant10": {
+   "old": 0.48729920993115017,
+   "new": 0.9780343608771344,
+   "vr_old": 0.3452439588756354,
+   "vr_new": 1.0150782722210687,
+   "same": false,
+   "slices_with_truncated_lung": 200
+  },
+  "ant20": {
+   "old": 0.2327500805452832,
+   "new": 0.9747011183956806,
+   "vr_old": 0.14380573178869593,
+   "vr_new": 1.0064631445236036,
+   "same": false,
+   "slices_with_truncated_lung": 201
+  },
+  "post0": {
+   "old": 0.9800084696004763,
+   "new": 0.9800084696004763,
+   "vr_old": 1.032162980906478,
+   "vr_new": 1.032162980906478,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_012_exp.nii.gz": {
+  "post30": {
+   "old": 7.167080167375212e-06,
+   "new": 0.6589062814223112,
+   "vr_old": 0.008075091365576702,
+   "vr_new": 0.5448471018899278,
+   "same": false,
+   "slices_with_truncated_lung": 199
+  },
+  "ant20": {
+   "old": 0.25663903968307156,
+   "new": 0.9434894093666688,
+   "vr_old": 0.1513206120417596,
+   "vr_new": 0.9533192557212804,
+   "same": false,
+   "slices_with_truncated_lung": 175
+  },
+  "post20": {
+   "old": 0.0008016472308965634,
+   "new": 0.6647200825945563,
+   "vr_old": 0.007795423538722222,
+   "vr_new": 0.5434035549384124,
+   "same": false,
+   "slices_with_truncated_lung": 173
+  },
+  "ant30": {
+   "old": 0.2130275456213051,
+   "new": 0.9436073958470073,
+   "vr_old": 0.12289935608901045,
+   "vr_new": 0.9425277803487205,
+   "same": false,
+   "slices_with_truncated_lung": 196
+  },
+  "ant10": {
+   "old": 0.32259522957188125,
+   "new": 0.9487056435017008,
+   "vr_old": 0.20285727044233787,
+   "vr_new": 0.9606878117863203,
+   "same": false,
+   "slices_with_truncated_lung": 130
+  },
+  "post0": {
+   "old": 0.9141439995431564,
+   "new": 0.9540546610462304,
+   "vr_old": 0.896731402151729,
+   "vr_new": 0.9704551186731263,
+   "same": false,
+   "slices_with_truncated_lung": 17
+  },
+  "post10": {
+   "old": 0.01618527747344199,
+   "new": 0.9405782951937005,
+   "vr_old": 0.012134147837393586,
+   "vr_new": 0.9466123663959831,
+   "same": false,
+   "slices_with_truncated_lung": 252
+  }
+ },
+ "train/training/scans/case_013_exp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.6631112224673053,
+   "vr_old": 0.019641296023963296,
+   "vr_new": 0.5146958165886187,
+   "same": false,
+   "slices_with_truncated_lung": 155
+  },
+  "post10": {
+   "old": 0.0,
+   "new": 0.6199338840110997,
+   "vr_old": 0.013306184569508831,
+   "vr_new": 0.45720339420762607,
+   "same": false,
+   "slices_with_truncated_lung": 118
+  },
+  "ant30": {
+   "old": 0.05513693983261734,
+   "new": 0.9741660126225117,
+   "vr_old": 0.028796502156696,
+   "vr_new": 0.9744398225464381,
+   "same": false,
+   "slices_with_truncated_lung": 212
+  },
+  "post20": {
+   "old": 0.0,
+   "new": 0.6647623650262275,
+   "vr_old": 0.015467913386089419,
+   "vr_new": 0.5129335131896884,
+   "same": false,
+   "slices_with_truncated_lung": 131
+  },
+  "ant10": {
+   "old": 0.40134896876137105,
+   "new": 0.9816504565668446,
+   "vr_old": 0.2595195316867535,
+   "vr_new": 0.9879777754899388,
+   "same": false,
+   "slices_with_truncated_lung": 159
+  },
+  "post0": {
+   "old": 0.986218303302481,
+   "new": 0.986218303302481,
+   "vr_old": 0.9973396516606393,
+   "vr_new": 0.9973396516606393,
+   "same": true,
+   "slices_with_truncated_lung": 5
+  },
+  "ant20": {
+   "old": 0.11582013503732337,
+   "new": 0.9780695695500684,
+   "vr_old": 0.06298650047064189,
+   "vr_new": 0.9806738656361266,
+   "same": false,
+   "slices_with_truncated_lung": 216
+  }
+ },
+ "train/training/scans/case_012_insp.nii.gz": {
+  "ant30": {
+   "old": 0.27779882707312253,
+   "new": 0.9706386636839881,
+   "vr_old": 0.17704509925563253,
+   "vr_new": 1.0121000527993615,
+   "same": false,
+   "slices_with_truncated_lung": 206
+  },
+  "post30": {
+   "old": 0.001829743958373325,
+   "new": 0.5883210646840701,
+   "vr_old": 0.012970195442434673,
+   "vr_new": 0.4484967398679398,
+   "same": false,
+   "slices_with_truncated_lung": 199
+  },
+  "post10": {
+   "old": 0.1745357708829436,
+   "new": 0.9644671461879343,
+   "vr_old": 0.10824430023067505,
+   "vr_new": 1.0138161001706736,
+   "same": false,
+   "slices_with_truncated_lung": 277
+  },
+  "post0": {
+   "old": 0.9743529795106679,
+   "new": 0.9743529795106679,
+   "vr_old": 1.034744754248172,
+   "vr_new": 1.034744754248172,
+   "same": true,
+   "slices_with_truncated_lung": 18
+  },
+  "ant10": {
+   "old": 0.559736779733724,
+   "new": 0.9730486061778375,
+   "vr_old": 0.41523099729094576,
+   "vr_new": 1.0242886220415417,
+   "same": false,
+   "slices_with_truncated_lung": 122
+  },
+  "post20": {
+   "old": 0.016653490488216245,
+   "new": 0.9573699077359241,
+   "vr_old": 0.01853005294300841,
+   "vr_new": 1.007829869582668,
+   "same": false,
+   "slices_with_truncated_lung": 335
+  },
+  "ant20": {
+   "old": 0.40168081452022913,
+   "new": 0.9721912371739164,
+   "vr_old": 0.27228580805283775,
+   "vr_new": 1.015500145046019,
+   "same": false,
+   "slices_with_truncated_lung": 163
+  }
+ },
+ "train/training/scans/case_013_insp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.9513462420748324,
+   "vr_old": 0.027857329885772265,
+   "vr_new": 0.9737396218592828,
+   "same": false,
+   "slices_with_truncated_lung": 308
+  },
+  "post10": {
+   "old": 0.17517204567550565,
+   "new": 0.9712216612409599,
+   "vr_old": 0.12281176270279473,
+   "vr_new": 0.9964098946805147,
+   "same": false,
+   "slices_with_truncated_lung": 211
+  },
+  "post20": {
+   "old": 0.020766091085573545,
+   "new": 0.9616660854080156,
+   "vr_old": 0.034117071326089134,
+   "vr_new": 0.9836126836538355,
+   "same": false,
+   "slices_with_truncated_lung": 276
+  },
+  "ant10": {
+   "old": 0.34725821450349914,
+   "new": 0.9766163891109441,
+   "vr_old": 0.22613599810060658,
+   "vr_new": 0.9999827676000245,
+   "same": false,
+   "slices_with_truncated_lung": 183
+  },
+  "post0": {
+   "old": 0.9821164670072612,
+   "new": 0.9821164670072612,
+   "vr_old": 1.0158323928213768,
+   "vr_new": 1.0158323928213768,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant20": {
+   "old": 0.19770375677265323,
+   "new": 0.9732760842448172,
+   "vr_old": 0.12154001859776929,
+   "vr_new": 0.9934137181667326,
+   "same": false,
+   "slices_with_truncated_lung": 206
+  },
+  "ant30": {
+   "old": 0.13205077910461813,
+   "new": 0.9703162025413006,
+   "vr_old": 0.08089664538204334,
+   "vr_new": 0.9865338102114177,
+   "same": false,
+   "slices_with_truncated_lung": 222
+  }
+ },
+ "train/training/scans/case_014_exp.nii.gz": {
+  "post30": {
+   "old": 0.0,
+   "new": 0.7120705027175093,
+   "vr_old": 0.006675991485348921,
+   "vr_new": 0.590947560718182,
+   "same": false,
+   "slices_with_truncated_lung": 198
+  },
+  "post10": {
+   "old": 0.22458879497668174,
+   "new": 0.9590977736828274,
+   "vr_old": 0.13463654924820306,
+   "vr_new": 0.9592400310687079,
+   "same": false,
+   "slices_with_truncated_lung": 241
+  },
+  "post20": {
+   "old": 0.0,
+   "new": 0.5348049866171112,
+   "vr_old": 0.005175483136856659,
+   "vr_new": 0.3719327921303292,
+   "same": false,
+   "slices_with_truncated_lung": 208
+  },
+  "ant30": {
+   "old": 0.22914198516144882,
+   "new": 0.9643810264407365,
+   "vr_old": 0.13056570628804245,
+   "vr_new": 0.963443681790384,
+   "same": false,
+   "slices_with_truncated_lung": 187
+  },
+  "ant10": {
+   "old": 0.6593842341981019,
+   "new": 0.9694148048319094,
+   "vr_old": 0.5094588611697483,
+   "vr_new": 0.9783378136748666,
+   "same": false,
+   "slices_with_truncated_lung": 90
+  },
+  "ant20": {
+   "old": 0.3045447301889474,
+   "new": 0.966845787944218,
+   "vr_old": 0.18856589990555195,
+   "vr_new": 0.9707710185287094,
+   "same": false,
+   "slices_with_truncated_lung": 154
+  },
+  "post0": {
+   "old": 0.9726244463529957,
+   "new": 0.9726244463529957,
+   "vr_old": 0.9847191678116937,
+   "vr_new": 0.9847191678116937,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_015_exp.nii.gz": {
+  "post30": {
+   "old": 0.00013387459576147452,
+   "new": 0.598673920072081,
+   "vr_old": 0.007458765348843744,
+   "vr_new": 0.4470103121751103,
+   "same": false,
+   "slices_with_truncated_lung": 103
+  },
+  "post20": {
+   "old": 0.03459266331681639,
+   "new": 0.6001731895076434,
+   "vr_old": 0.02368569369832131,
+   "vr_new": 0.445884372911747,
+   "same": false,
+   "slices_with_truncated_lung": 91
+  },
+  "post10": {
+   "old": 0.2743747586488881,
+   "new": 0.9436204959152289,
+   "vr_old": 0.16873690503876587,
+   "vr_new": 0.9231553427441835,
+   "same": false,
+   "slices_with_truncated_lung": 147
+  },
+  "ant10": {
+   "old": 0.47081806387627456,
+   "new": 0.9472056957937199,
+   "vr_old": 0.32043328481522104,
+   "vr_new": 0.9289776163287776,
+   "same": false,
+   "slices_with_truncated_lung": 146
+  },
+  "ant30": {
+   "old": 0.05379124661971131,
+   "new": 0.9436840670634424,
+   "vr_old": 0.03403219493101086,
+   "vr_new": 0.9251553478813974,
+   "same": false,
+   "slices_with_truncated_lung": 240
+  },
+  "ant20": {
+   "old": 0.22662570635456816,
+   "new": 0.9456558774409676,
+   "vr_old": 0.13685148068961367,
+   "vr_new": 0.9269910665914599,
+   "same": false,
+   "slices_with_truncated_lung": 191
+  },
+  "post0": {
+   "old": 0.9507217484324064,
+   "new": 0.9507217484324064,
+   "vr_old": 0.9363564725266853,
+   "vr_new": 0.9363564725266853,
+   "same": true,
+   "slices_with_truncated_lung": 29
+  }
+ },
+ "train/training/scans/case_014_insp.nii.gz": {
+  "post20": {
+   "old": 0.042959064485171464,
+   "new": 0.9550699171087835,
+   "vr_old": 0.05381489690375445,
+   "vr_new": 0.986079036149558,
+   "same": false,
+   "slices_with_truncated_lung": 287
+  },
+  "ant10": {
+   "old": 0.5421416674341607,
+   "new": 0.9721438138657102,
+   "vr_old": 0.4025355032856891,
+   "vr_new": 1.0162439915621884,
+   "same": false,
+   "slices_with_truncated_lung": 156
+  },
+  "post10": {
+   "old": 0.2709322753055725,
+   "new": 0.965851739092014,
+   "vr_old": 0.1960558238920916,
+   "vr_new": 1.0024717875664968,
+   "same": false,
+   "slices_with_truncated_lung": 217
+  },
+  "ant20": {
+   "old": 0.3076079593687158,
+   "new": 0.9687868059792731,
+   "vr_old": 0.19870522127317983,
+   "vr_new": 1.0103674699838874,
+   "same": false,
+   "slices_with_truncated_lung": 172
+  },
+  "post30": {
+   "old": 0.0,
+   "new": 0.9460393129494375,
+   "vr_old": 0.038934595864721505,
+   "vr_new": 0.9769452174300651,
+   "same": false,
+   "slices_with_truncated_lung": 317
+  },
+  "ant30": {
+   "old": 0.18036065374402907,
+   "new": 0.9657274141999798,
+   "vr_old": 0.11087983087632831,
+   "vr_new": 1.0047434686614587,
+   "same": false,
+   "slices_with_truncated_lung": 213
+  },
+  "post0": {
+   "old": 0.9759422059031873,
+   "new": 0.9759422059031873,
+   "vr_old": 1.024340884513414,
+   "vr_new": 1.024340884513414,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_015_insp.nii.gz": {
+  "post10": {
+   "old": 0.3421095213984831,
+   "new": 0.9730705512166221,
+   "vr_old": 0.22035625759919866,
+   "vr_new": 1.005180394127188,
+   "same": false,
+   "slices_with_truncated_lung": 199
+  },
+  "post30": {
+   "old": 0.002323316841036544,
+   "new": 0.9559020167495367,
+   "vr_old": 0.011432291393231764,
+   "vr_new": 0.9780478585453438,
+   "same": false,
+   "slices_with_truncated_lung": 347
+  },
+  "ant30": {
+   "old": 0.1162791908839031,
+   "new": 0.9674057901546868,
+   "vr_old": 0.06470349583525482,
+   "vr_new": 1.0013123129145454,
+   "same": false,
+   "slices_with_truncated_lung": 293
+  },
+  "post20": {
+   "old": 0.06225975096440923,
+   "new": 0.9639473056455371,
+   "vr_old": 0.03894857033437173,
+   "vr_new": 0.9882032860944695,
+   "same": false,
+   "slices_with_truncated_lung": 294
+  },
+  "ant10": {
+   "old": 0.5920099875156055,
+   "new": 0.9750001669352688,
+   "vr_old": 0.4500384982063156,
+   "vr_new": 1.0125763442356248,
+   "same": false,
+   "slices_with_truncated_lung": 142
+  },
+  "ant20": {
+   "old": 0.24912101460237557,
+   "new": 0.9712221267927345,
+   "vr_old": 0.15404642705332264,
+   "vr_new": 1.0071755807598626,
+   "same": false,
+   "slices_with_truncated_lung": 224
+  },
+  "post0": {
+   "old": 0.9796472465909771,
+   "new": 0.9796472465909771,
+   "vr_old": 1.021452154181633,
+   "vr_new": 1.021452154181633,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_016_exp.nii.gz": {
+  "post30": {
+   "old": 0.017174938447951246,
+   "new": 0.6849996056051759,
+   "vr_old": 0.017430975302506733,
+   "vr_new": 0.5750546072324245,
+   "same": false,
+   "slices_with_truncated_lung": 153
+  },
+  "post10": {
+   "old": 0.1068584425961901,
+   "new": 0.9618375468640891,
+   "vr_old": 0.06399961615967757,
+   "vr_new": 0.9815890989348431,
+   "same": false,
+   "slices_with_truncated_lung": 189
+  },
+  "ant10": {
+   "old": 0.5342262146929432,
+   "new": 0.9718539060048061,
+   "vr_old": 0.3821679809409917,
+   "vr_new": 1.0007366434177256,
+   "same": false,
+   "slices_with_truncated_lung": 82
+  },
+  "ant30": {
+   "old": 0.2225494735723449,
+   "new": 0.968878442126569,
+   "vr_old": 0.13538728714774204,
+   "vr_new": 0.9800027148560803,
+   "same": false,
+   "slices_with_truncated_lung": 130
+  },
+  "post20": {
+   "old": 0.013598070009375653,
+   "new": 0.6943121897758506,
+   "vr_old": 0.013750866124503118,
+   "vr_new": 0.5764309288501513,
+   "same": false,
+   "slices_with_truncated_lung": 119
+  },
+  "ant20": {
+   "old": 0.3192396899552642,
+   "new": 0.9709504713472955,
+   "vr_old": 0.20094356280267514,
+   "vr_new": 0.987320626846306,
+   "same": false,
+   "slices_with_truncated_lung": 106
+  },
+  "post0": {
+   "old": 0.9764758384437694,
+   "new": 0.9764758384437694,
+   "vr_old": 1.0095006725814633,
+   "vr_new": 1.0095006725814633,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_016_insp.nii.gz": {
+  "post20": {
+   "old": 0.0,
+   "new": 0.9557555516220562,
+   "vr_old": 0.018654355170681147,
+   "vr_new": 0.983511088966116,
+   "same": false,
+   "slices_with_truncated_lung": 262
+  },
+  "ant20": {
+   "old": 0.356822143652802,
+   "new": 0.9727540393136729,
+   "vr_old": 0.2306335734275359,
+   "vr_new": 1.0094288204798825,
+   "same": false,
+   "slices_with_truncated_lung": 122
+  },
+  "post10": {
+   "old": 0.16396368369777894,
+   "new": 0.965062235796749,
+   "vr_old": 0.09958752752367081,
+   "vr_new": 0.9953603597926655,
+   "same": false,
+   "slices_with_truncated_lung": 198
+  },
+  "ant10": {
+   "old": 0.5395253019464002,
+   "new": 0.9752646566584732,
+   "vr_old": 0.3904589072439366,
+   "vr_new": 1.017324735299563,
+   "same": false,
+   "slices_with_truncated_lung": 93
+  },
+  "ant30": {
+   "old": 0.2274672337243212,
+   "new": 0.9718496777771252,
+   "vr_old": 0.14032071028082074,
+   "vr_new": 1.0013090622173162,
+   "same": false,
+   "slices_with_truncated_lung": 132
+  },
+  "post30": {
+   "old": 0.0,
+   "new": 0.6803953313508058,
+   "vr_old": 0.02359419996968625,
+   "vr_new": 0.5701776545136904,
+   "same": false,
+   "slices_with_truncated_lung": 163
+  },
+  "post0": {
+   "old": 0.9795025602768854,
+   "new": 0.9795025602768854,
+   "vr_old": 1.0255165324653075,
+   "vr_new": 1.0255165324653075,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_017_exp.nii.gz": {
+  "ant30": {
+   "old": 0.1829441425564204,
+   "new": 0.9470107338231173,
+   "vr_old": 0.1016843433218355,
+   "vr_new": 0.9246254604801891,
+   "same": false,
+   "slices_with_truncated_lung": 170
+  },
+  "post30": {
+   "old": 0.0003291281618671473,
+   "new": 0.5410467922625266,
+   "vr_old": 0.008181154833066749,
+   "vr_new": 0.3862233154053449,
+   "same": false,
+   "slices_with_truncated_lung": 150
+  },
+  "post20": {
+   "old": 0.0002581913072250952,
+   "new": 0.6780873379335317,
+   "vr_old": 0.006406577368976726,
+   "vr_new": 0.5327916102722197,
+   "same": false,
+   "slices_with_truncated_lung": 167
+  },
+  "post10": {
+   "old": 0.00021515349008205078,
+   "new": 0.6830746509497176,
+   "vr_old": 0.005332972131834347,
+   "vr_new": 0.5356733730444981,
+   "same": false,
+   "slices_with_truncated_lung": 121
+  },
+  "post0": {
+   "old": 0.613113283066521,
+   "new": 0.9561893693077999,
+   "vr_old": 0.45651675182862334,
+   "vr_new": 0.9414622034849365,
+   "same": false,
+   "slices_with_truncated_lung": 59
+  },
+  "ant10": {
+   "old": 0.3698022083725777,
+   "new": 0.9536384992145592,
+   "vr_old": 0.23489689291897337,
+   "vr_new": 0.9370283259625269,
+   "same": false,
+   "slices_with_truncated_lung": 107
+  },
+  "ant20": {
+   "old": 0.19863294385697283,
+   "new": 0.9499698994523224,
+   "vr_old": 0.11130092771655345,
+   "vr_new": 0.9310373755917394,
+   "same": false,
+   "slices_with_truncated_lung": 166
+  }
+ },
+ "train/training/scans/case_018_exp.nii.gz": {
+  "post10": {
+   "old": 0.2503576889303719,
+   "new": 0.9720910155572775,
+   "vr_old": 0.14724468062623136,
+   "vr_new": 0.991078997485024,
+   "same": false,
+   "slices_with_truncated_lung": 173
+  },
+  "post20": {
+   "old": 0.01280699709690407,
+   "new": 0.6046964981441778,
+   "vr_old": 0.006654089978868498,
+   "vr_new": 0.4457746995260411,
+   "same": false,
+   "slices_with_truncated_lung": 115
+  },
+  "ant10": {
+   "old": 0.610836161668682,
+   "new": 0.9759765113474094,
+   "vr_old": 0.46016719041853327,
+   "vr_new": 0.9990678106785015,
+   "same": false,
+   "slices_with_truncated_lung": 108
+  },
+  "ant30": {
+   "old": 0.13165819723815725,
+   "new": 0.9657758131460936,
+   "vr_old": 0.07360866957582776,
+   "vr_new": 0.982465065938687,
+   "same": false,
+   "slices_with_truncated_lung": 191
+  },
+  "ant20": {
+   "old": 0.26837289472781534,
+   "new": 0.9706180990609096,
+   "vr_old": 0.1605796827395222,
+   "vr_new": 0.9897763053622768,
+   "same": false,
+   "slices_with_truncated_lung": 165
+  },
+  "post0": {
+   "old": 0.9808118294795999,
+   "new": 0.9808118294795999,
+   "vr_old": 1.0087384983007526,
+   "vr_new": 1.0087384983007526,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post30": {
+   "old": 0.015257130775857445,
+   "new": 0.6019832898034327,
+   "vr_old": 0.00793720211637519,
+   "vr_new": 0.4442940724637451,
+   "same": false,
+   "slices_with_truncated_lung": 143
+  }
+ },
+ "train/training/scans/case_017_insp.nii.gz": {
+  "post30": {
+   "old": 1.044052762250393e-05,
+   "new": 0.672155881520772,
+   "vr_old": 0.014944320405890412,
+   "vr_new": 0.5542548873957167,
+   "same": false,
+   "slices_with_truncated_lung": 195
+  },
+  "post10": {
+   "old": 0.15631128572337108,
+   "new": 0.9684521303812306,
+   "vr_old": 0.09532247918199363,
+   "vr_new": 1.0060092334922006,
+   "same": false,
+   "slices_with_truncated_lung": 283
+  },
+  "ant30": {
+   "old": 0.17334845021033524,
+   "new": 0.9637092607518548,
+   "vr_old": 0.10776336699802648,
+   "vr_new": 0.9925039882137988,
+   "same": false,
+   "slices_with_truncated_lung": 224
+  },
+  "ant20": {
+   "old": 0.2942412919725155,
+   "new": 0.9747597075940072,
+   "vr_old": 0.18759103593550025,
+   "vr_new": 1.015641078264538,
+   "same": false,
+   "slices_with_truncated_lung": 194
+  },
+  "post20": {
+   "old": 0.006109104635386616,
+   "new": 0.9593028288021351,
+   "vr_old": 0.012968663395851135,
+   "vr_new": 0.9957100942756256,
+   "same": false,
+   "slices_with_truncated_lung": 329
+  },
+  "ant10": {
+   "old": 0.5718158958802944,
+   "new": 0.9771333059308412,
+   "vr_old": 0.4233842916897475,
+   "vr_new": 1.0206647411643905,
+   "same": false,
+   "slices_with_truncated_lung": 106
+  },
+  "post0": {
+   "old": 0.9793799155331427,
+   "new": 0.9793799155331427,
+   "vr_old": 1.0263034499807873,
+   "vr_new": 1.0263034499807873,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_018_insp.nii.gz": {
+  "post30": {
+   "old": 0.004304283633186252,
+   "new": 0.9546052518934097,
+   "vr_old": 0.010250828098877986,
+   "vr_new": 0.9892879343084132,
+   "same": false,
+   "slices_with_truncated_lung": 264
+  },
+  "post20": {
+   "old": 0.060041820740580364,
+   "new": 0.9626094440981806,
+   "vr_old": 0.040462256410742824,
+   "vr_new": 0.9973844833228207,
+   "same": false,
+   "slices_with_truncated_lung": 245
+  },
+  "post10": {
+   "old": 0.3896573996710373,
+   "new": 0.9722273425499232,
+   "vr_old": 0.2611635310772463,
+   "vr_new": 1.0155530359808085,
+   "same": false,
+   "slices_with_truncated_lung": 146
+  },
+  "ant30": {
+   "old": 0.19031780755148342,
+   "new": 0.9643205924858756,
+   "vr_old": 0.11573725788261313,
+   "vr_new": 1.0060429806513265,
+   "same": false,
+   "slices_with_truncated_lung": 218
+  },
+  "ant20": {
+   "old": 0.27744521756376106,
+   "new": 0.9688755066216949,
+   "vr_old": 0.17655844793429482,
+   "vr_new": 1.0110594500309005,
+   "same": false,
+   "slices_with_truncated_lung": 196
+  },
+  "post0": {
+   "old": 0.9778253531933193,
+   "new": 0.9778253531933193,
+   "vr_old": 1.0303445575567738,
+   "vr_new": 1.0303445575567738,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.5322040034973788,
+   "new": 0.9724410638486238,
+   "vr_old": 0.39031662780622545,
+   "vr_new": 1.0203013228258413,
+   "same": false,
+   "slices_with_truncated_lung": 122
+  }
+ },
+ "train/training/scans/case_019_exp.nii.gz": {
+  "post30": {
+   "old": 0.001877616201698565,
+   "new": 0.9139835231214098,
+   "vr_old": 0.008009638883333415,
+   "vr_new": 0.8775481334419496,
+   "same": false,
+   "slices_with_truncated_lung": 297
+  },
+  "ant30": {
+   "old": 0.035154146587508775,
+   "new": 0.9270332976274586,
+   "vr_old": 0.023217698176898078,
+   "vr_new": 0.9125918874056715,
+   "same": false,
+   "slices_with_truncated_lung": 183
+  },
+  "post20": {
+   "old": 0.00194303732234951,
+   "new": 0.5133697125380527,
+   "vr_old": 0.007327282060944683,
+   "vr_new": 0.35473966134152135,
+   "same": false,
+   "slices_with_truncated_lung": 173
+  },
+  "ant10": {
+   "old": 0.47874496127490185,
+   "new": 0.9335259177256037,
+   "vr_old": 0.32759094727344257,
+   "vr_new": 0.9182480886983706,
+   "same": false,
+   "slices_with_truncated_lung": 102
+  },
+  "post10": {
+   "old": 0.001613961880059485,
+   "new": 0.5473539689889266,
+   "vr_old": 0.006078780096820244,
+   "vr_new": 0.38484212876933016,
+   "same": false,
+   "slices_with_truncated_lung": 111
+  },
+  "ant20": {
+   "old": 0.09206483136328422,
+   "new": 0.9274737194024621,
+   "vr_old": 0.0483126515750944,
+   "vr_new": 0.9097223562408733,
+   "same": false,
+   "slices_with_truncated_lung": 167
+  },
+  "post0": {
+   "old": 0.9381295142961292,
+   "new": 0.9381295142961292,
+   "vr_old": 0.9260237840038802,
+   "vr_new": 0.9260237840038802,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_019_insp.nii.gz": {
+  "post30": {
+   "old": 0.005099950043078795,
+   "new": 0.9465540990890913,
+   "vr_old": 0.01105196428937436,
+   "vr_new": 0.9768800344339913,
+   "same": false,
+   "slices_with_truncated_lung": 311
+  },
+  "ant20": {
+   "old": 0.1797094984527029,
+   "new": 0.9716448729047763,
+   "vr_old": 0.10661778884029754,
+   "vr_new": 0.9994766238159303,
+   "same": false,
+   "slices_with_truncated_lung": 217
+  },
+  "post20": {
+   "old": 0.0427996494177831,
+   "new": 0.956697790924787,
+   "vr_old": 0.02591690929999266,
+   "vr_new": 0.9867730175430012,
+   "same": false,
+   "slices_with_truncated_lung": 274
+  },
+  "ant30": {
+   "old": 0.12694227137847316,
+   "new": 0.968981529603156,
+   "vr_old": 0.07274242148378672,
+   "vr_new": 0.9952420627695632,
+   "same": false,
+   "slices_with_truncated_lung": 239
+  },
+  "post10": {
+   "old": 0.1886225163913143,
+   "new": 0.9656076155443932,
+   "vr_old": 0.11495775481447693,
+   "vr_new": 0.9980973909364874,
+   "same": false,
+   "slices_with_truncated_lung": 234
+  },
+  "ant10": {
+   "old": 0.3692987314353893,
+   "new": 0.9728303923353987,
+   "vr_old": 0.24946200790150228,
+   "vr_new": 1.012736244240199,
+   "same": false,
+   "slices_with_truncated_lung": 161
+  },
+  "post0": {
+   "old": 0.9783912320109799,
+   "new": 0.9783912320109799,
+   "vr_old": 1.0247234715453886,
+   "vr_new": 1.0247234715453886,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  }
+ },
+ "train/training/scans/case_020_exp.nii.gz": {
+  "post10": {
+   "old": 0.23060745832642343,
+   "new": 0.9574093814941633,
+   "vr_old": 0.15064422815815437,
+   "vr_new": 0.9847888971950466,
+   "same": false,
+   "slices_with_truncated_lung": 161
+  },
+  "ant20": {
+   "old": 0.4873229149254902,
+   "new": 0.959290667311878,
+   "vr_old": 0.3480287094318023,
+   "vr_new": 0.994968053762373,
+   "same": false,
+   "slices_with_truncated_lung": 107
+  },
+  "ant30": {
+   "old": 0.3467448542865674,
+   "new": 0.9592080975273332,
+   "vr_old": 0.23431985137931113,
+   "vr_new": 0.9811479983741742,
+   "same": false,
+   "slices_with_truncated_lung": 137
+  },
+  "post20": {
+   "old": 0.01998823248637166,
+   "new": 0.9479584375908955,
+   "vr_old": 0.028831415412329718,
+   "vr_new": 0.9766895715096654,
+   "same": false,
+   "slices_with_truncated_lung": 274
+  },
+  "post0": {
+   "old": 0.9643264472135799,
+   "new": 0.9643264472135799,
+   "vr_old": 0.9958716283540506,
+   "vr_new": 0.9958716283540506,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "post30": {
+   "old": 0.014787230143312685,
+   "new": 0.6917880711648561,
+   "vr_old": 0.030558283599002794,
+   "vr_new": 0.5903029387323412,
+   "same": false,
+   "slices_with_truncated_lung": 156
+  },
+  "ant10": {
+   "old": 0.6660662809831603,
+   "new": 0.9630538031920585,
+   "vr_old": 0.5315232538240255,
+   "vr_new": 0.9993582482418039,
+   "same": false,
+   "slices_with_truncated_lung": 75
+  }
+ },
+ "train/training/scans/case_020_insp.nii.gz": {
+  "post30": {
+   "old": 0.007962189012279536,
+   "new": 0.9391571948013885,
+   "vr_old": 0.03619587714645283,
+   "vr_new": 0.9872720937730767,
+   "same": false,
+   "slices_with_truncated_lung": 381
+  },
+  "ant30": {
+   "old": 0.29288765610537393,
+   "new": 0.9689174822622225,
+   "vr_old": 0.1965876612538127,
+   "vr_new": 1.0044632037205559,
+   "same": false,
+   "slices_with_truncated_lung": 188
+  },
+  "post10": {
+   "old": 0.17022529295501712,
+   "new": 0.9629583519720715,
+   "vr_old": 0.11343049630197431,
+   "vr_new": 1.003978055312519,
+   "same": false,
+   "slices_with_truncated_lung": 249
+  },
+  "ant20": {
+   "old": 0.4584132453383859,
+   "new": 0.9709131300230304,
+   "vr_old": 0.3259784107254901,
+   "vr_new": 1.0105189023531371,
+   "same": false,
+   "slices_with_truncated_lung": 153
+  },
+  "post20": {
+   "old": 0.019643742084686968,
+   "new": 0.9531387793784897,
+   "vr_old": 0.02864066819122908,
+   "vr_new": 0.9967563434371837,
+   "same": false,
+   "slices_with_truncated_lung": 303
+  },
+  "post0": {
+   "old": 0.974196030263415,
+   "new": 0.974196030263415,
+   "vr_old": 1.0219223790919436,
+   "vr_new": 1.0219223790919436,
+   "same": true,
+   "slices_with_truncated_lung": 0
+  },
+  "ant10": {
+   "old": 0.7147524537158614,
+   "new": 0.9725349216634512,
+   "vr_old": 0.5993345730792483,
+   "vr_new": 1.016649618109587,
+   "same": false,
+   "slices_with_truncated_lung": 101
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "adopted": {
+  "rc": 0,
+  "s": 53,
+  "TRE": 8.642662204188579,
+  "ref": 8.642662204188579,
+  "NDV_image_pct": 0.0023534798534798535,
+  "affine_equal": true,
+  "out": "mode=cbct cbct_refine=False seed=42 runtime_s=26.44 NDV_image_pct=0.002353 min_detJ_image=-0.4233 SDlogJ_image=0.5299",
+  "err": ""
+ },
+ "refine": {
+  "rc": 0,
+  "s": 62,
+  "TRE": 8.807787805048834,
+  "ref": 8.807779948063567,
+  "NDV_image_pct": 0.0,
+  "affine_equal": true,
+  "out": "mode=cbct cbct_refine=True seed=42 runtime_s=34.03 NDV_image_pct=0 min_detJ_image=0.008679 SDlogJ_image=0.3059",
+  "err": ""
+ }
+}

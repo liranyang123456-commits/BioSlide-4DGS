@@ -1,0 +1,492 @@
+{
+  "selected": {
+    "lambda_weight": 0.75,
+    "grid_sp": 6,
+    "disp_hw": 4,
+    "selected_niter": 40,
+    "selected_smooth": 5
+  },
+  "search": [
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 14.5226
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 12.4615
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 11.9697
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 14.4899
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 12.4204
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 11.9702
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 15.0067
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 12.345
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 11.6236
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 14.955
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 12.2878
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 11.622
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 14.0732
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 12.0603
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 11.5606
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 14.104
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 12.0613
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 11.5837
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 17.436
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 13.8697
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 12.8387
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 17.4401
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 13.8209
+    },
+    {
+      "cfg": {
+        "lambda_weight": 0.75,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 12.851
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 12.3904
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 12.1119
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 12.0595
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 12.3786
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 12.1205
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 12.0848
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 12.0728
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 11.7232
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 11.6592
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 12.1229
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 11.7596
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 4,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 11.6953
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 11.8998
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 11.634
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 11.5733
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 11.8816
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 11.6462
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 4,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 11.6071
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 0
+      },
+      "score": 12.9135
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 3
+      },
+      "score": 12.4812
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 40,
+        "selected_smooth": 5
+      },
+      "score": 12.3638
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 0
+      },
+      "score": 12.8618
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 3
+      },
+      "score": 12.4726
+    },
+    {
+      "cfg": {
+        "lambda_weight": 1.25,
+        "grid_sp": 6,
+        "disp_hw": 6,
+        "selected_niter": 80,
+        "selected_smooth": 5
+      },
+      "score": 12.3578
+    }
+  ],
+  "source": "parsed from official_cbct.log (search finished 2026-12-21 20:42)"
+}

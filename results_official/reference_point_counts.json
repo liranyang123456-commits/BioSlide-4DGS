@@ -1,0 +1,33 @@
+{
+ "source": "number of rows in the reference files used for evaluation (fixed image)",
+ "LungCT_landmarks": {
+  "LungCT_0001": 81,
+  "LungCT_0002": 100,
+  "LungCT_0003": 100
+ },
+ "LungCT_keypoints": {
+  "LungCT_0001": 1322,
+  "LungCT_0002": 2191,
+  "LungCT_0003": 1566
+ },
+ "NLST_keypoints": {
+  "NLST_0101": 2151,
+  "NLST_0102": 2481,
+  "NLST_0103": 2387,
+  "NLST_0104": 1875,
+  "NLST_0105": 2337,
+  "NLST_0106": 1963,
+  "NLST_0107": 2117,
+  "NLST_0108": 1697,
+  "NLST_0109": 2528,
+  "NLST_0110": 1813
+ },
+ "ThoraxCBCT_keypoints": {
+  "ThoraxCBCT_0000_01": 30896,
+  "ThoraxCBCT_0000_02": 31058,
+  "ThoraxCBCT_0001_01": 30274,
+  "ThoraxCBCT_0001_02": 29339,
+  "ThoraxCBCT_0002_01": 19522,
+  "ThoraxCBCT_0002_02": 23012
+ }
+}

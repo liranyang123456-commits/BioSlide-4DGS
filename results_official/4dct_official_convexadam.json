@@ -1,0 +1,74 @@
+{
+  "protocol": {
+    "convexAdam_cfg": {
+      "lambda_weight": 0.65,
+      "grid_sp": 4,
+      "disp_hw": 6,
+      "selected_niter": 50,
+      "selected_smooth": 3
+    }
+  },
+  "per_patient": {
+    "P112": {
+      "convexAdam_9xPairwise_official": {
+        "cycle_runtime_s": 16.179026126861572,
+        "MultiPhase_Dice": 0.9604163150128415,
+        "PeakInsp_ph5_Dice": 0.9443780996199642,
+        "ROI_ASD_mm": 0.3566322042590966,
+        "MIND_SSD_Lung": 0.22688197675678465,
+        "Temporal_Accel_mm_ph2": 1.2439010262489318,
+        "NDV_pct": 0.0,
+        "SDlogJ": 0.08178713028510386,
+        "min_detJ": 0.4018741250038147
+      }
+    },
+    "P107": {
+      "convexAdam_9xPairwise_official": {
+        "cycle_runtime_s": 13.21098518371582,
+        "MultiPhase_Dice": 0.932342485568771,
+        "PeakInsp_ph5_Dice": 0.9115198924402615,
+        "ROI_ASD_mm": 0.17313907815965707,
+        "MIND_SSD_Lung": 0.35686782168017495,
+        "Temporal_Accel_mm_ph2": 1.4599517464637757,
+        "NDV_pct": 0.0,
+        "SDlogJ": 0.11970053406634557,
+        "min_detJ": 0.31924882531166077
+      }
+    },
+    "P113": {
+      "convexAdam_9xPairwise_official": {
+        "cycle_runtime_s": 16.505714416503906,
+        "MultiPhase_Dice": 0.9376629014806414,
+        "PeakInsp_ph5_Dice": 0.9217415476183988,
+        "ROI_ASD_mm": 0.2532172523944069,
+        "MIND_SSD_Lung": 0.2081418451335695,
+        "Temporal_Accel_mm_ph2": 0.9494716763496399,
+        "NDV_pct": 0.0,
+        "SDlogJ": 0.08751885139819574,
+        "min_detJ": 0.5388497710227966
+      }
+    }
+  },
+  "summary": {
+    "convexAdam_9xPairwise_official": {
+      "cycle_runtime_s_mean": 15.298575242360434,
+      "cycle_runtime_s_std": 1.4821618218807333,
+      "MultiPhase_Dice_mean": 0.943473900687418,
+      "MultiPhase_Dice_std": 0.012175405776935714,
+      "PeakInsp_ph5_Dice_mean": 0.9258798465595414,
+      "PeakInsp_ph5_Dice_std": 0.013729762886050713,
+      "ROI_ASD_mm_mean": 0.26099617827105354,
+      "ROI_ASD_mm_std": 0.0751124294964199,
+      "MIND_SSD_Lung_mean": 0.2639638811901764,
+      "MIND_SSD_Lung_std": 0.06613700301767916,
+      "Temporal_Accel_mm_ph2_mean": 1.2177748163541158,
+      "Temporal_Accel_mm_ph2_std": 0.2092198359438133,
+      "NDV_pct_mean": 0.0,
+      "NDV_pct_std": 0.0,
+      "SDlogJ_mean": 0.09633550524988173,
+      "SDlogJ_std": 0.016686453296515816,
+      "min_detJ_mean": 0.4199909071127574,
+      "min_detJ_std": 0.09056234384773651
+    }
+  }
+}
